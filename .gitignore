@@ -221,3 +221,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Virtual environment
+.venv/
+
+# Environment secrets
+.env
+!.env.example
+
+# Raw and generated data
+data/raw/*.csv
+data/processed/*.csv
+data/synthetic/*.csv
+
+# SQLite database
+*.db
+*.db-wal
+*.db-shm
+
+# Model weights
+models/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
