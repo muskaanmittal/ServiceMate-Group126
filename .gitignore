@@ -232,8 +232,7 @@ __marimo__/
 
 # Raw and generated data
 data/raw/*.csv
-data/processed/*.csv
-data/synthetic/*.csv
+
 
 # SQLite database
 *.db
