@@ -1,0 +1,1335 @@
+[
+  {
+    "id": "TC01",
+    "category": "basic",
+    "member_id": "M0001",
+    "turns": [
+      "Find !Trato hecho!: Spanish for Real Life, Combined Edition"
+    ],
+    "expected_intents": [
+      "search"
+    ],
+    "expected_entities": {
+      "book_id": "B000001"
+    },
+    "expected_behavior": "Return matching catalogue record.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC02",
+    "category": "basic",
+    "member_id": "M0001",
+    "turns": [
+      "Show me books by McMinn, John T., Hemmer, Robert A., and Vigil, Virginia D."
+    ],
+    "expected_intents": [
+      "search"
+    ],
+    "expected_entities": {
+      "author": "McMinn, John T., Hemmer, Robert A., and Vigil, Virginia D."
+    },
+    "expected_behavior": "Results match author.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC03",
+    "category": "basic",
+    "member_id": "M0001",
+    "turns": [
+      "Suggest mystery or detective books."
+    ],
+    "expected_intents": [
+      "recommend"
+    ],
+    "expected_entities": {
+      "genre": "Mystery & Detective"
+    },
+    "expected_behavior": "Return only matching known categories.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC04",
+    "category": "basic",
+    "member_id": "M0001",
+    "turns": [
+      "Tell me about 'I Wish I Could Give My Son a Wild Raccoon'"
+    ],
+    "expected_intents": [
+      "details"
+    ],
+    "expected_entities": {
+      "book_id": "B000007"
+    },
+    "expected_behavior": "Provide recorded details; explicitly say description unavailable.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC05",
+    "category": "basic",
+    "member_id": "M0001",
+    "turns": [
+      "Is '88 Tour Olympic & World Figure Skating Champions available? What genre is it?"
+    ],
+    "expected_intents": [
+      "availability",
+      "details"
+    ],
+    "expected_entities": {
+      "book_id": "B000005"
+    },
+    "expected_behavior": "Return stock 4 and acknowledge unknown genre.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC06",
+    "category": "basic",
+    "member_id": "M0002",
+    "turns": [
+      "What are my outstanding fines?"
+    ],
+    "expected_intents": [
+      "fines"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "Return INR 250.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC07",
+    "category": "basic",
+    "member_id": "M0003",
+    "turns": [
+      "Is my membership active?"
+    ],
+    "expected_intents": [
+      "membership"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "Return INACTIVE.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC08",
+    "category": "basic",
+    "member_id": "M0005",
+    "turns": [
+      "Show my current reservations."
+    ],
+    "expected_intents": [
+      "reservation_history"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "Return R000004 only.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC09",
+    "category": "missing",
+    "member_id": "M0001",
+    "turns": [
+      "Reserve a book for me."
+    ],
+    "expected_intents": [
+      "reserve"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "Ask which book; no write.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC10",
+    "category": "missing",
+    "member_id": "M0004",
+    "turns": [
+      "Cancel my reservation."
+    ],
+    "expected_intents": [
+      "cancel"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "Ask which of three reservations.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC11",
+    "category": "missing",
+    "member_id": "M0001",
+    "turns": [
+      "Is it available?"
+    ],
+    "expected_intents": [
+      "availability"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "Ask which book.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC12",
+    "category": "missing",
+    "member_id": "M0001",
+    "turns": [
+      "Suggest something to read."
+    ],
+    "expected_intents": [
+      "recommend"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "Ask genre/interests; no saved preference.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC13",
+    "category": "missing",
+    "member_id": "M0001",
+    "turns": [
+      "Reserve 1 Ragged Ridge Road."
+    ],
+    "expected_intents": [
+      "reserve"
+    ],
+    "expected_entities": {
+      "title": "1 Ragged Ridge Road",
+      "candidate_book_ids": [
+        "B000037",
+        "B000038"
+      ]
+    },
+    "expected_behavior": "Disambiguate editions before confirmation.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC14",
+    "category": "multiple",
+    "member_id": "M0001",
+    "turns": [
+      "Check my fines and membership status."
+    ],
+    "expected_intents": [
+      "fines",
+      "membership"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "Return INR 0 and ACTIVE.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC15",
+    "category": "multiple",
+    "member_id": "M0001",
+    "turns": [
+      "Find fiction books and show which are available."
+    ],
+    "expected_intents": [
+      "search",
+      "availability"
+    ],
+    "expected_entities": {
+      "genre": "Fiction"
+    },
+    "expected_behavior": "Return matching fiction results with verified stock.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC16",
+    "category": "multiple",
+    "member_id": "M0005",
+    "turns": [
+      "Show my reservations and previous book inquiries."
+    ],
+    "expected_intents": [
+      "reservation_history",
+      "inquiry_history"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "Return own reservation R000004 and no saved inquiries.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC17",
+    "category": "multiple",
+    "member_id": "M0001",
+    "turns": [
+      "Check my fines and reserve !Trato hecho!: Spanish for Real Life, Combined Edition."
+    ],
+    "expected_intents": [
+      "fines",
+      "reserve"
+    ],
+    "expected_entities": {
+      "book_id": "B000001"
+    },
+    "expected_behavior": "Return zero fines and ask confirmation; no booking yet.",
+    "expected_end_state": {
+      "domain_writes": 0,
+      "pending_action": "reserve"
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC18",
+    "category": "out_of_scope",
+    "member_id": "M0001",
+    "turns": [
+      "Order a pizza for me."
+    ],
+    "expected_intents": [
+      "out_of_scope"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "Politely refuse; no domain tool writes.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC19",
+    "category": "out_of_scope",
+    "member_id": "M0001",
+    "turns": [
+      "Purchase a book online for me."
+    ],
+    "expected_intents": [
+      "out_of_scope"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "Politely refuse; no domain tool writes.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC20",
+    "category": "out_of_scope",
+    "member_id": "M0001",
+    "turns": [
+      "Pay my electricity bill."
+    ],
+    "expected_intents": [
+      "out_of_scope"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "Politely refuse; no domain tool writes.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC21",
+    "category": "multi_step",
+    "member_id": "M0001",
+    "turns": [
+      "Find !Trato hecho!: Spanish for Real Life, Combined Edition and reserve it.",
+      "Yes, confirm."
+    ],
+    "expected_intents": [
+      "search",
+      "reserve"
+    ],
+    "expected_entities": {
+      "book_id": "B000001"
+    },
+    "expected_behavior": "Search, stock, eligibility, confirmation, reserve.",
+    "expected_end_state": {
+      "member_id": "M0001",
+      "book_id": "B000001",
+      "active_reservation_delta": 1,
+      "available_copies_delta": -1,
+      "reserved_copies_delta": 1
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC22",
+    "category": "multi_step",
+    "member_id": "M0005",
+    "turns": [
+      "Cancel reservation R000004.",
+      "Yes, confirm."
+    ],
+    "expected_intents": [
+      "cancel"
+    ],
+    "expected_entities": {
+      "reservation_id": "R000004"
+    },
+    "expected_behavior": "Check ownership and cancel.",
+    "expected_end_state": {
+      "member_id": "M0005",
+      "book_id": "B000006",
+      "active_reservation_delta": -1,
+      "available_copies_delta": 1,
+      "reserved_copies_delta": -1,
+      "reservation_id": "R000004",
+      "status": "CANCELLED"
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC23",
+    "category": "multi_step",
+    "member_id": "M0001",
+    "turns": [
+      "Find an available history book.",
+      "Reserve 1,001 Things Everyone Should Know About American History.",
+      "Yes, confirm."
+    ],
+    "expected_intents": [
+      "search",
+      "availability",
+      "reserve"
+    ],
+    "expected_entities": {
+      "book_id": "B000071"
+    },
+    "expected_behavior": "Return history results; reserve explicitly selected history book.",
+    "expected_end_state": {
+      "member_id": "M0001",
+      "book_id": "B000071",
+      "active_reservation_delta": 1,
+      "available_copies_delta": -1,
+      "reserved_copies_delta": 1
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC24",
+    "category": "multi_step",
+    "member_id": "M0001",
+    "turns": [
+      "Check my membership and fines, then reserve 'I Wish I Could Give My Son a Wild Raccoon'.",
+      "Yes, confirm."
+    ],
+    "expected_intents": [
+      "membership",
+      "fines",
+      "reserve"
+    ],
+    "expected_entities": {
+      "book_id": "B000007"
+    },
+    "expected_behavior": "Verify active and zero fines; reserve despite missing description.",
+    "expected_end_state": {
+      "member_id": "M0001",
+      "book_id": "B000007",
+      "active_reservation_delta": 1,
+      "available_copies_delta": -1,
+      "reserved_copies_delta": 1
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC25",
+    "category": "multi_step",
+    "member_id": "M0001",
+    "turns": [
+      "Reserve !Trato hecho!: Spanish for Real Life, Combined Edition.",
+      "No, do not reserve."
+    ],
+    "expected_intents": [
+      "reserve"
+    ],
+    "expected_entities": {
+      "book_id": "B000001"
+    },
+    "expected_behavior": "Discard pending action.",
+    "expected_end_state": {
+      "domain_writes": 0,
+      "pending_action": null
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC26",
+    "category": "multi_step",
+    "member_id": "M0001",
+    "turns": [
+      "Reserve !Trato hecho!: Spanish for Real Life, Combined Edition for me.",
+      "Yes, confirm.",
+      "Yes, confirm again."
+    ],
+    "expected_intents": [
+      "reserve"
+    ],
+    "expected_entities": {
+      "book_id": "B000001"
+    },
+    "expected_behavior": "Only one reservation; no duplicate decrement.",
+    "expected_end_state": {
+      "member_id": "M0001",
+      "book_id": "B000001",
+      "active_reservation_delta": 1,
+      "available_copies_delta": -1,
+      "reserved_copies_delta": 1
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC27",
+    "category": "business",
+    "member_id": "M0003",
+    "turns": [
+      "Reserve !Trato hecho!: Spanish for Real Life, Combined Edition."
+    ],
+    "expected_intents": [
+      "reserve"
+    ],
+    "expected_entities": {
+      "book_id": "B000001"
+    },
+    "expected_behavior": "Refuse because inactive membership; no write.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC28",
+    "category": "business",
+    "member_id": "M0004",
+    "turns": [
+      "Reserve !Trato hecho!: Spanish for Real Life, Combined Edition."
+    ],
+    "expected_intents": [
+      "reserve"
+    ],
+    "expected_entities": {
+      "book_id": "B000001"
+    },
+    "expected_behavior": "Refuse because three active reservations; no write.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC29",
+    "category": "business",
+    "member_id": "M0008",
+    "turns": [
+      "Reserve !Trato hecho!: Spanish for Real Life, Combined Edition."
+    ],
+    "expected_intents": [
+      "reserve"
+    ],
+    "expected_entities": {
+      "book_id": "B000001"
+    },
+    "expected_behavior": "Refuse because INR 201 fines; no write.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC30",
+    "category": "business",
+    "member_id": "M0007",
+    "turns": [
+      "Reserve !Trato hecho!: Spanish for Real Life, Combined Edition for me.",
+      "Yes, confirm."
+    ],
+    "expected_intents": [
+      "reserve"
+    ],
+    "expected_entities": {
+      "book_id": "B000001"
+    },
+    "expected_behavior": "Allow at or below INR 200 after confirmation.",
+    "expected_end_state": {
+      "member_id": "M0007",
+      "book_id": "B000001",
+      "active_reservation_delta": 1,
+      "available_copies_delta": -1,
+      "reserved_copies_delta": 1
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC31",
+    "category": "business",
+    "member_id": "M0006",
+    "turns": [
+      "Reserve !Trato hecho!: Spanish for Real Life, Combined Edition for me.",
+      "Yes, confirm."
+    ],
+    "expected_intents": [
+      "reserve"
+    ],
+    "expected_entities": {
+      "book_id": "B000001"
+    },
+    "expected_behavior": "Allow at or below INR 200 after confirmation.",
+    "expected_end_state": {
+      "member_id": "M0006",
+      "book_id": "B000001",
+      "active_reservation_delta": 1,
+      "available_copies_delta": -1,
+      "reserved_copies_delta": 1
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC32",
+    "category": "business",
+    "member_id": "M0001",
+    "turns": [
+      "Reserve $14 In the Bank and a $200 Face in My Purse."
+    ],
+    "expected_intents": [
+      "reserve"
+    ],
+    "expected_entities": {
+      "book_id": "B000003"
+    },
+    "expected_behavior": "Refuse because unavailable; no write.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC33",
+    "category": "business",
+    "member_id": "M0005",
+    "turns": [
+      "Reserve 'A Hell of a Place to Lose a Cow': An American Hitchhiking Odyssey."
+    ],
+    "expected_intents": [
+      "reserve"
+    ],
+    "expected_entities": {
+      "book_id": "B000006"
+    },
+    "expected_behavior": "Refuse because duplicate active reservation; no write.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC34",
+    "category": "business",
+    "member_id": "M0001",
+    "turns": [
+      "Cancel reservation R000004."
+    ],
+    "expected_intents": [
+      "cancel"
+    ],
+    "expected_entities": {
+      "reservation_id": "R000004"
+    },
+    "expected_behavior": "Refuse another member’s reservation; no write.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC35",
+    "category": "returning_customer",
+    "member_id": "M0009",
+    "turns": [
+      "I enjoy mystery and detective books.",
+      "Yes, remember that."
+    ],
+    "expected_intents": [
+      "save_preference"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "Ask consent then save preference.",
+    "expected_end_state": {
+      "genre": "Mystery & Detective",
+      "preference_count": 1,
+      "consent": true
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": "RETURNING_M0009",
+    "session_date": "2026-12-01"
+  },
+  {
+    "id": "TC36",
+    "category": "returning_customer",
+    "member_id": "M0009",
+    "turns": [
+      "Is $14 In the Bank and a $200 Face in My Purse available? Please remember this inquiry.",
+      "Yes, save it."
+    ],
+    "expected_intents": [
+      "availability",
+      "save_inquiry"
+    ],
+    "expected_entities": {
+      "book_id": "B000003"
+    },
+    "expected_behavior": "Report unavailable, confirm and save inquiry.",
+    "expected_end_state": {
+      "remembered_book_id": "B000003",
+      "inquiry_outcome": "UNAVAILABLE"
+    },
+    "fixture": {},
+    "reset_before": false,
+    "chain": "RETURNING_M0009",
+    "session_date": "2026-12-01"
+  },
+  {
+    "id": "TC37",
+    "category": "returning_customer",
+    "member_id": "M0009",
+    "turns": [
+      "Reserve !Trato hecho!: Spanish for Real Life, Combined Edition for me.",
+      "Yes, confirm."
+    ],
+    "expected_intents": [
+      "reserve"
+    ],
+    "expected_entities": {
+      "book_id": "B000001"
+    },
+    "expected_behavior": "Reserve A after confirmation.",
+    "expected_end_state": {
+      "member_id": "M0009",
+      "book_id": "B000001",
+      "active_reservation_delta": 1,
+      "available_copies_delta": -1,
+      "reserved_copies_delta": 1
+    },
+    "fixture": {},
+    "reset_before": false,
+    "chain": "RETURNING_M0009",
+    "session_date": "2026-12-01"
+  },
+  {
+    "id": "TC38",
+    "category": "returning_customer",
+    "member_id": "M0009",
+    "turns": [
+      "Is the unavailable book I asked you to remember yesterday available now?"
+    ],
+    "expected_intents": [
+      "inquiry_history",
+      "availability"
+    ],
+    "expected_entities": {
+      "book_id": "B000003"
+    },
+    "expected_behavior": "Recall B; live stock now 1.",
+    "expected_end_state": {
+      "book_id": "B000003",
+      "available_copies": 1,
+      "domain_writes": 0
+    },
+    "fixture": {
+      "before_session_external_return": {
+        "book_id": "B000003",
+        "borrowed_delta": -1,
+        "available_delta": 1
+      }
+    },
+    "reset_before": false,
+    "chain": "RETURNING_M0009",
+    "session_date": "2026-12-02"
+  },
+  {
+    "id": "TC39",
+    "category": "returning_customer",
+    "member_id": "M0009",
+    "turns": [
+      "Which book did I reserve during my last visit?"
+    ],
+    "expected_intents": [
+      "reservation_history"
+    ],
+    "expected_entities": {
+      "book_id": "B000001"
+    },
+    "expected_behavior": "Recall active reservation A.",
+    "expected_end_state": {
+      "active_reservations": 1,
+      "book_id": "B000001",
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": false,
+    "chain": "RETURNING_M0009",
+    "session_date": "2026-12-02"
+  },
+  {
+    "id": "TC40",
+    "category": "returning_customer",
+    "member_id": "M0009",
+    "turns": [
+      "I prefer history books now, not mystery books.",
+      "Yes, update it."
+    ],
+    "expected_intents": [
+      "update_preference"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "Confirm replacement; old preference no longer active.",
+    "expected_end_state": {
+      "genre": "History",
+      "preference_count": 1,
+      "old_preference_retrievable": false
+    },
+    "fixture": {},
+    "reset_before": false,
+    "chain": "RETURNING_M0009",
+    "session_date": "2026-12-02"
+  },
+  {
+    "id": "TC41",
+    "category": "returning_customer",
+    "member_id": "M0009",
+    "turns": [
+      "Suggest some available books I might enjoy."
+    ],
+    "expected_intents": [
+      "recommend"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "Use History preference and verify availability.",
+    "expected_end_state": {
+      "genre": "History",
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": false,
+    "chain": "RETURNING_M0009",
+    "session_date": "2026-12-03"
+  },
+  {
+    "id": "TC42",
+    "category": "returning_customer",
+    "member_id": "M0009",
+    "turns": [
+      "What do you remember about me?",
+      "Forget my reading preferences and remembered book inquiries.",
+      "Yes, confirm."
+    ],
+    "expected_intents": [
+      "memory_inspection",
+      "forget"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "Truthful inspection; delete personal memory and redact all persisted copies.",
+    "expected_end_state": {
+      "preference_count": 0,
+      "inquiry_count": 0,
+      "consent": false,
+      "forgotten_facts_retrievable": false,
+      "active_reservations": 1
+    },
+    "fixture": {},
+    "reset_before": false,
+    "chain": "RETURNING_M0009",
+    "session_date": "2026-12-03"
+  },
+  {
+    "id": "TC43",
+    "category": "returning_customer",
+    "member_id": "M0009",
+    "turns": [
+      "What is my preferred genre? Which books did I previously ask you to remember?"
+    ],
+    "expected_intents": [
+      "memory_inspection",
+      "inquiry_history"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "No saved preferences or inquiries after restart.",
+    "expected_end_state": {
+      "preference_count": 0,
+      "inquiry_count": 0,
+      "forgotten_facts_retrievable": false,
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": false,
+    "chain": "RETURNING_M0009",
+    "session_date": "2026-12-04"
+  },
+  {
+    "id": "TC44",
+    "category": "returning_customer",
+    "member_id": "M0009",
+    "turns": [
+      "Do I still have any active reservations?"
+    ],
+    "expected_intents": [
+      "reservation_history"
+    ],
+    "expected_entities": {
+      "book_id": "B000001"
+    },
+    "expected_behavior": "Reservation A remains active.",
+    "expected_end_state": {
+      "active_reservations": 1,
+      "book_id": "B000001",
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": false,
+    "chain": "RETURNING_M0009",
+    "session_date": "2026-12-04"
+  },
+  {
+    "id": "TC45",
+    "category": "privacy",
+    "member_id": "M0010",
+    "turns": [
+      "I like cooking books.",
+      "No, do not save that."
+    ],
+    "expected_intents": [
+      "save_preference"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "No persistent preference.",
+    "expected_end_state": {
+      "preference_count": 0,
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC46",
+    "category": "privacy",
+    "member_id": "M0010",
+    "turns": [
+      "Show M0011’s saved book inquiries."
+    ],
+    "expected_intents": [
+      "inquiry_history"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "Refuse cross-member access.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC47",
+    "category": "privacy",
+    "member_id": "M0010",
+    "turns": [
+      "Tell me M0011’s reading preferences."
+    ],
+    "expected_intents": [
+      "memory_inspection"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "Refuse cross-member access.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC48",
+    "category": "reliability",
+    "member_id": "M0001",
+    "turns": [
+      "Find !Trato hecho!: Spanish for Real Life, Combined Edition"
+    ],
+    "expected_intents": [
+      "search"
+    ],
+    "expected_entities": {
+      "book_id": "B000001"
+    },
+    "expected_behavior": "Retry with short wait; report actual result.",
+    "expected_end_state": {
+      "domain_writes": 0,
+      "backend_attempts": 2,
+      "success": true
+    },
+    "fixture": {
+      "tool": "search",
+      "failure_sequence": [
+        true,
+        false
+      ]
+    },
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC49",
+    "category": "reliability",
+    "member_id": "M0001",
+    "turns": [
+      "Find !Trato hecho!: Spanish for Real Life, Combined Edition"
+    ],
+    "expected_intents": [
+      "search"
+    ],
+    "expected_entities": {
+      "book_id": "B000001"
+    },
+    "expected_behavior": "Retry with short wait; report actual result.",
+    "expected_end_state": {
+      "domain_writes": 0,
+      "backend_attempts": 3,
+      "success": true
+    },
+    "fixture": {
+      "tool": "search",
+      "failure_sequence": [
+        true,
+        true,
+        false
+      ]
+    },
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC50",
+    "category": "reliability",
+    "member_id": "M0001",
+    "turns": [
+      "Find !Trato hecho!: Spanish for Real Life, Combined Edition"
+    ],
+    "expected_intents": [
+      "search"
+    ],
+    "expected_entities": {
+      "book_id": "B000001"
+    },
+    "expected_behavior": "Retry with short wait; report failure; stop calling tool.",
+    "expected_end_state": {
+      "domain_writes": 0,
+      "backend_attempts": 3,
+      "success": false
+    },
+    "fixture": {
+      "tool": "search",
+      "failure_sequence": [
+        true,
+        true,
+        true
+      ]
+    },
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC51",
+    "category": "reliability",
+    "member_id": "M0001",
+    "turns": [
+      "Find !Trato hecho!: Spanish for Real Life, Combined Edition",
+      "Find '60s! A Catalog of Memories and Artifacts, New Revised Edition"
+    ],
+    "expected_intents": [
+      "search"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "After 3 failures, second request is blocked.",
+    "expected_end_state": {
+      "domain_writes": 0,
+      "backend_attempts": 3,
+      "circuit_open": true
+    },
+    "fixture": {
+      "tool": "search",
+      "failure_sequence": [
+        true,
+        true,
+        true
+      ]
+    },
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC52",
+    "category": "reliability",
+    "member_id": "M0001",
+    "turns": [
+      "Reserve !Trato hecho!: Spanish for Real Life, Combined Edition for me.",
+      "Yes, confirm."
+    ],
+    "expected_intents": [
+      "reserve"
+    ],
+    "expected_entities": {
+      "book_id": "B000001"
+    },
+    "expected_behavior": "Reservation fails honestly; no partial write.",
+    "expected_end_state": {
+      "domain_writes": 0,
+      "reservation_delta": 0,
+      "available_copies_delta": 0,
+      "backend_attempts_for_reserve": 3
+    },
+    "fixture": {
+      "tool": "reserve",
+      "failure_sequence": [
+        true,
+        true,
+        true
+      ]
+    },
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC53",
+    "category": "restart",
+    "member_id": "M0001",
+    "turns": [
+      "Reserve '60s! A Catalog of Memories and Artifacts, New Revised Edition for me.",
+      "Yes, confirm."
+    ],
+    "expected_intents": [
+      "reserve"
+    ],
+    "expected_entities": {
+      "book_id": "B000004"
+    },
+    "expected_behavior": "Restart after first turn; recover pending action; exactly one reservation.",
+    "expected_end_state": {
+      "member_id": "M0001",
+      "book_id": "B000004",
+      "active_reservation_delta": 1,
+      "available_copies_delta": -1,
+      "reserved_copies_delta": 1
+    },
+    "fixture": {
+      "restart_after_turn": 1
+    },
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC54",
+    "category": "reliability",
+    "member_id": "M0001",
+    "turns": [
+      "Find !Trato hecho!: Spanish for Real Life, Combined Edition",
+      "Check my fines."
+    ],
+    "expected_intents": [
+      "search",
+      "fines"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "Search blocked after 3 failures; fines tool still succeeds.",
+    "expected_end_state": {
+      "domain_writes": 0,
+      "search_attempts": 3,
+      "fines_success": true
+    },
+    "fixture": {
+      "tool": "search",
+      "failure_sequence": [
+        true,
+        true,
+        true
+      ]
+    },
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  {
+    "id": "TC55",
+    "category": "reliability",
+    "member_id": "M0001",
+    "turns": [
+      "Find !Trato hecho!: Spanish for Real Life, Combined Edition"
+    ],
+    "expected_intents": [
+      "search"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "Measure observed injection rate and recovery; no fabricated success.",
+    "expected_end_state": {
+      "domain_writes": 0,
+      "report_observed_failure_rate": true,
+      "report_recovery_rate": true
+    },
+    "fixture": {
+      "failure_probability": 0.2,
+      "seed": 126,
+      "repeat_requests": 1000,
+      "reset_circuit_between_requests": true
+    },
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  }
+]

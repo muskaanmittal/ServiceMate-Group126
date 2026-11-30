@@ -1,0 +1,24 @@
+{
+  "seed": 126,
+  "sha256": {
+    "data\\processed\\books.csv": "68dabe39ec4104fed58147f6c95dd88de38a9a4c3034a64712bb07c9ca577260",
+    "data\\synthetic\\fines.csv": "0ccacef22ade2e749e74beb7fbd652c1a2f1b6c43d3527d02135a5582b59286e",
+    "data\\synthetic\\inquiry_history.csv": "d5a9a3ce32775ada68136cb6362f168283b5c4ed86f188f1127d01885bda4e51",
+    "data\\synthetic\\inventory.csv": "e936aaecffa70c253b1ae6f324e5779e1e664a80b396183f600a9850f873667d",
+    "data\\synthetic\\member_preferences.csv": "33540983f012d3328bb0629610a932bc34bc7ecc4bd889d11841c8587a61eca4",
+    "data\\synthetic\\members.csv": "b1f43d3ce3a7c535b9d405a5798af683c0d727d76560f91c70c39d5f009cf3b3",
+    "data\\synthetic\\reservations.csv": "9d2aabf42b3bdf8c80e7b1b0f0973e9e58d3d6cc523094b319b9197d6a09b4e7",
+    "evaluation\\test_fixtures.json": "bbbd2745103bdcf3daabdf8395c381406b4245ded699519ef8342a441d0519a9",
+    "evaluation\\test_cases.json": "73fe42b81430853056c91fd179ce41fae403920168f58991807d995247a15179"
+  },
+  "counts": {
+    "books": 103032,
+    "members": 100,
+    "inventory": 103032,
+    "reservations": 200,
+    "inquiry_history": 500,
+    "fines": 100,
+    "member_preferences": 60,
+    "test_cases": 55
+  }
+}

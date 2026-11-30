@@ -1,0 +1,124 @@
+{
+  "seed": 126,
+  "catalogue_sha256": "68dabe39ec4104fed58147f6c95dd88de38a9a4c3034a64712bb07c9ca577260",
+  "book_fixtures": {
+    "A": {
+      "book_id": "B000001",
+      "title": "!Trato hecho!: Spanish for Real Life, Combined Edition",
+      "authors": "McMinn, John T., Hemmer, Robert A., and Vigil, Virginia D.",
+      "category": "Foreign Language Study, Spanish",
+      "primary_category": "Foreign Language Study",
+      "publish_year": "1995"
+    },
+    "B": {
+      "book_id": "B000003",
+      "title": "$14 In the Bank and a $200 Face in My Purse",
+      "authors": "Guisewite, Cathy",
+      "category": "Humor, General",
+      "primary_category": "Humor",
+      "publish_year": "1990"
+    },
+    "C": {
+      "book_id": "B000004",
+      "title": "'60s! A Catalog of Memories and Artifacts, New Revised Edition",
+      "authors": "Javna, John and Javna, Gordon",
+      "category": "History, General",
+      "primary_category": "History",
+      "publish_year": "1988"
+    },
+    "D": {
+      "book_id": "B000006",
+      "title": "'A Hell of a Place to Lose a Cow': An American Hitchhiking Odyssey",
+      "authors": "Brookes, Tim",
+      "category": "Travel, Special Interest, Adventure",
+      "primary_category": "Travel",
+      "publish_year": "2001"
+    },
+    "E": {
+      "book_id": "B000015",
+      "title": "'Tis the Season to Be Murdered",
+      "authors": "Wolzien, Valerie",
+      "category": "Fiction, Mystery & Detective, General",
+      "primary_category": "Fiction",
+      "publish_year": "1994"
+    },
+    "F": {
+      "book_id": "B000016",
+      "title": "'Tis the Season: A Vegetarian Christmas Cookbook",
+      "authors": "Blanchard, Nanette",
+      "category": "Cooking, Holiday",
+      "primary_category": "Cooking",
+      "publish_year": "1995"
+    },
+    "G": {
+      "book_id": "B000017",
+      "title": "'Tis: A Memoir",
+      "authors": "McCourt, Frank",
+      "category": "Social Science, Emigration & Immigration",
+      "primary_category": "Social Science",
+      "publish_year": "2000"
+    },
+    "HISTORY": {
+      "book_id": "B000071",
+      "title": "1,001 Things Everyone Should Know About American History",
+      "authors": "Garraty, John A.",
+      "category": "History, General",
+      "primary_category": "History",
+      "publish_year": "1992"
+    },
+    "MYSTERY": {
+      "book_id": "B000090",
+      "title": "1-900-A-N-Y-T-I-M-E: A Novel",
+      "authors": "Price-Thompson, Tracy",
+      "category": "Fiction, African American, Mystery & Detective",
+      "primary_category": "Fiction",
+      "publish_year": "2009"
+    },
+    "FICTION": {
+      "book_id": "B000021",
+      "title": "(Lady Susan / The Watsons / Sanditon)",
+      "authors": "Austen, Jane and Drabble, Margaret.",
+      "category": "Fiction, Short Stories (single author)",
+      "primary_category": "Fiction",
+      "publish_year": "1975"
+    },
+    "NO_CATEGORY": {
+      "book_id": "B000005",
+      "title": "'88 Tour Olympic & World Figure Skating Champions",
+      "authors": "Tom Collins",
+      "category": null,
+      "primary_category": "Unknown",
+      "publish_year": "1988"
+    },
+    "NO_DESCRIPTION": {
+      "book_id": "B000007",
+      "title": "'I Wish I Could Give My Son a Wild Raccoon'",
+      "authors": "Wigginton, Eliot",
+      "category": null,
+      "primary_category": "Unknown",
+      "publish_year": "1976"
+    },
+    "NO_AUTHOR": {
+      "book_id": "B000057",
+      "title": "1,001 Gardening Secrets (The Experts Never Tell You) (2004-05-03)",
+      "authors": null,
+      "category": null,
+      "primary_category": "Unknown",
+      "publish_year": "2004"
+    },
+    "AMBIGUOUS": {
+      "title": "1 Ragged Ridge Road",
+      "book_ids": [
+        "B000037",
+        "B000038"
+      ]
+    }
+  },
+  "session_dates": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
+  ],
+  "baseline": "Reset independent cases; preserve chain TC35–TC44, restart at each new session date."
+}
