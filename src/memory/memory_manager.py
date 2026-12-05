@@ -35,7 +35,16 @@ class MemoryManager:
         category = category.strip()
         with database_session(self.db_path, write=True) as c:
             self._member(c, member)
-            row = c.execute('SELECT primary_category FROM books WHERE primary_category=? COLLATE NOCASE LIMIT 1', (category,)).fetchone()
+            row = c.execute(
+                """
+                SELECT ?
+                FROM books
+                WHERE primary_category = ? COLLATE NOCASE
+                OR subcategory = ? COLLATE NOCASE
+                OR category = ? COLLATE NOCASE
+                LIMIT 1
+                """,
+                (category, category, category, category)).fetchone()
             if not row or row[0].casefold() == 'unknown':
                 raise ValueError('Unknown category')
             self._grant(c, member, 'PREFERENCE')
