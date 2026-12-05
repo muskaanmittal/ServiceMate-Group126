@@ -5,3 +5,4 @@ ipykernel
 pytest
 google-genai
 python-dotenv
+streamlit
