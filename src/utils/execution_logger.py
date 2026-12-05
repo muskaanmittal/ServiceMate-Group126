@@ -58,6 +58,7 @@ class ExecutionLogger:
             test_case_id=test_case_id
         )
 
+    
     def log_llm_call(
         self,
         model,
@@ -68,14 +69,18 @@ class ExecutionLogger:
         success=True,
         session_id=None,
         error_type=None,
-        test_case_id=None
+        test_case_id=None,
+        thinking_tokens=None,
+        total_tokens=None,
+        cached_tokens=None
     ):
-        total_tokens = (
-            input_tokens + output_tokens
-            if input_tokens is not None
-            and output_tokens is not None
-            else None
-        )
+        if total_tokens is None:
+            if input_tokens is not None and output_tokens is not None:
+                total_tokens = (
+                    input_tokens
+                    + output_tokens
+                    + (thinking_tokens or 0)
+                )
 
         return self._write(
             "llm_call",
@@ -83,6 +88,8 @@ class ExecutionLogger:
             stage=stage,
             input_tokens=input_tokens,
             output_tokens=output_tokens,
+            thinking_tokens=thinking_tokens,
+            cached_tokens=cached_tokens,
             total_tokens=total_tokens,
             latency_ms=latency_ms,
             success=success,
