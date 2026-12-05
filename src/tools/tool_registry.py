@@ -285,17 +285,16 @@ def _execute_tool(tool_name, arguments, *,
         if tool["member_scoped"]:
             params["member_id"] = member_id
 
-        result = tool["function"](
-            **params,
-            db_path=db_path
-        )
 
         if tool_name in {
              "request_reservation",
              "request_cancellation"
              }:
             params["session_id"] = session_id
-
+        result = tool["function"](
+            **params,
+            db_path=db_path
+        )
         return {
             "success": True,
             "tool": tool_name,
