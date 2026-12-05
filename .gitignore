@@ -247,3 +247,6 @@ models/
 
 # VS Code settings
 .vscode/
+
+.env
+!.env.example
