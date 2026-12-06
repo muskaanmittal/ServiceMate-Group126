@@ -6,6 +6,7 @@ from time import perf_counter
 from src.agent.session_manager import start_session, resume_session, load_state, save_state, end_session
 from src.database.connection import DB_PATH, database_session
 from src.tools.reservation_tools import confirm_action, decline_action, BusinessRuleError
+from src.reliability.retry_handler import ReliableDispatcher
 
 YES = {'yes', 'confirm', 'yes confirm', 'yes please', 'yes please confirm', 'i confirm'}
 NO = {'no', 'decline', 'no thanks', 'no thank you', 'do not confirm', 'no cancel'}
@@ -73,19 +74,102 @@ class ConversationManager:
         if action:
             if normalized not in YES|NO or state.get('presented_action_id')!=action['action_id']:
                 return ask(action)
-            operation = confirm_action if normalized in YES else decline_action
-            started = perf_counter(); success=False; error_type=None
-            try:
-                result=operation(session_id,member_id,action['action_id'],db_path=self.db_path)
-                success=True
-            except BusinessRuleError as exc:
-                error_type='BUSINESS_RULE'; return finish(f'No change was made: {exc}. You may decline the pending request.','business_refusal')
-            except Exception as exc:
-                error_type=type(exc).__name__; return finish('I could not verify the operation outcome. Please check your reservations before trying again.','backend_error')
-            finally:
-                logger=getattr(self.agent,'logger',None)
+            operation = (
+                confirm_action if normalized in YES
+                else decline_action
+            )
+
+            tool_name = (
+                "confirm_action" if normalized in YES
+                else "decline_action"
+            )
+
+            logger = getattr(self.agent, "logger", None)
+            dispatcher = getattr(self.agent, "dispatcher", None)
+
+            def trusted_operation():
+                try:
+                    result = operation(
+                        session_id,
+                        member_id,
+                        action["action_id"],
+                        db_path=self.db_path
+                    )
+
+                    return {
+                        "success": True,
+                        "data": result
+                    }
+
+                except BusinessRuleError as exc:
+                    return {
+                        "success": False,
+                        "error_type": "BUSINESS_RULE",
+                        "error": str(exc)
+                    }
+
+            if isinstance(dispatcher, ReliableDispatcher):
+                outcome = dispatcher.execute_trusted(
+                    tool_name,
+                    trusted_operation,
+                    session_id=session_id,
+                    logger=logger,
+                    test_case_id=test_case_id
+                )
+
+            else:
+                started = perf_counter()
+
+                try:
+                    outcome = trusted_operation()
+
+                except Exception:
+                    outcome = {
+                        "success": False,
+                        "error_type": "BACKEND_ERROR",
+                        "error": "Could not verify the operation outcome."
+                    }
+
                 if logger is not None:
-                    logger.log_tool_call(tool_name=operation.__name__,success=success,latency_ms=round((perf_counter()-started)*1000,3),session_id=session_id,error_type=error_type,test_case_id=test_case_id)
+                    logger.log_tool_call(
+                        tool_name=tool_name,
+                        success=outcome.get("success", False),
+                        latency_ms=round(
+                            (perf_counter() - started) * 1000, 3
+                        ),
+                        session_id=session_id,
+                        error_type=outcome.get("error_type"),
+                        test_case_id=test_case_id
+                    )
+
+            if not outcome.get("success"):
+                error_type = outcome.get("error_type")
+
+                if error_type == "BUSINESS_RULE":
+                    return finish(
+                        f"No change was made: {outcome['error']}. "
+                        "You may decline the pending request.",
+                        "business_refusal"
+                    )
+
+                if error_type in {
+                    "CIRCUIT_OPEN",
+                    "RETRY_EXHAUSTED"
+                }:
+                    return finish(
+                        "The transaction service is temporarily "
+                        "unavailable after repeated backend failures. "
+                        "This confirmation or decline was not executed.",
+                        "backend_unavailable"
+                    )
+
+                return finish(
+                    "I could not verify the operation outcome. "
+                    "Please check your reservations before trying again.",
+                    "backend_error"
+                )
+
+            result = outcome["data"]
             state.pop('presented_action_id',None)
             if result['status']=='DECLINED':
                 return finish('Request declined. No reservation change was made.','declined',result=result)

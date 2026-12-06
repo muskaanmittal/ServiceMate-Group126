@@ -14,6 +14,9 @@ class _ContextAgent:
     def run(self,message,**kw):
         kw['context']=self.memory.context(kw['member_id'],kw['session_id'],message,kw.get('context') or {},strategy=self.strategy,retrieval=self.retrieval,budget=self.budget)
         return self.agent.run(message,**kw)
+    @property
+    def dispatcher(self):
+        return getattr(self.agent, "dispatcher", None)
 
 
 class MemoryConversationManager(ConversationManager):

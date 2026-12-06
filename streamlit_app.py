@@ -30,11 +30,19 @@ with st.sidebar:
     st.header('Session settings')
     member = st.selectbox('Synthetic member',members)
     engine = st.selectbox('Agent',['ReAct','Optimized ReAct','Baseline'])
-    unreliable = st.checkbox('Simulate 20% backend failures')
+    unreliable = st.checkbox(
+    'Simulate 20% backend failures',
+    value=True
+)
     strategy = st.selectbox('Short-term memory',['state_recent','window'])
     retrieval = st.selectbox('Memory ranking',['relevance','recency'])
     budget = st.select_slider('Context budget (bytes, not tokens)', options=[256,800,1600,3200], value=1600)
-    st.caption('Failure simulation applies to ReAct tool dispatch, not confirmation transactions. Baseline uses its normal dispatcher.')
+    st.caption(
+    'Failure simulation protects ReAct tool calls and '
+    'trusted confirmation transactions. Failed tools are '
+    'blocked after three consecutive failures. '
+    'Baseline uses its normal dispatcher.'
+)
     if st.button('Reset simulated circuit breakers'):
         st.session_state.pop('dispatcher',None)
         st.session_state.pop('agent',None)

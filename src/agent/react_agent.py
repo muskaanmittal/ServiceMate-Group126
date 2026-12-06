@@ -189,6 +189,28 @@ class ReActAgent:
                 "result": tool_result
             })
 
+
+            if not tool_result.get("success"):
+                  error_type = tool_result.get("error_type")
+                  if error_type in {
+                    "CIRCUIT_OPEN",
+                    "RETRY_EXHAUSTED"
+                }:
+                    return finish(
+                        f"The {tool_name.replace('_', ' ')} service "
+                        "is temporarily unavailable after repeated "
+                        "backend failures. I could not complete this "
+                        "operation. Please try again later.",
+                        "backend_unavailable"
+                    )
+
+                  if error_type == "BACKEND_ERROR":
+                    return finish(
+                        "I could not verify the backend outcome. "
+                        "Please check your records before retrying.",
+                        "backend_error"
+                    )
+
             if (
                 tool_result["success"]
                 and tool_name in {
