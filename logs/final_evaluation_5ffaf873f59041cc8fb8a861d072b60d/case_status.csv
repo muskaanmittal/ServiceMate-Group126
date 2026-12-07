@@ -1,0 +1,56 @@
+﻿id,category,status,scope,evidence,reason
+TC01,basic,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC02,basic,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC03,basic,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC04,basic,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC05,basic,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC06,basic,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC07,basic,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC08,basic,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC09,missing,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC10,missing,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC11,missing,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC12,missing,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC13,missing,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC14,multiple,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC15,multiple,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC16,multiple,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC17,multiple,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC18,out_of_scope,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC19,out_of_scope,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC20,out_of_scope,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC21,multi_step,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC22,multi_step,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC23,multi_step,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC24,multi_step,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC25,multi_step,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC26,multi_step,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC27,business,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC28,business,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC29,business,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC30,business,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC31,business,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC32,business,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC33,business,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC34,business,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC35,returning_customer,NOT_RUN,full_conversation,,Dated returning-customer chain; preserve same evaluation database and actual dates
+TC36,returning_customer,NOT_RUN,full_conversation,,Dated returning-customer chain; preserve same evaluation database and actual dates
+TC37,returning_customer,NOT_RUN,full_conversation,,Dated returning-customer chain; preserve same evaluation database and actual dates
+TC38,returning_customer,NOT_RUN,full_conversation,,Dated returning-customer chain; preserve same evaluation database and actual dates
+TC39,returning_customer,NOT_RUN,full_conversation,,Dated returning-customer chain; preserve same evaluation database and actual dates
+TC40,returning_customer,NOT_RUN,full_conversation,,Dated returning-customer chain; preserve same evaluation database and actual dates
+TC41,returning_customer,NOT_RUN,full_conversation,,Dated returning-customer chain; preserve same evaluation database and actual dates
+TC42,returning_customer,NOT_RUN,full_conversation,,Dated returning-customer chain; preserve same evaluation database and actual dates
+TC43,returning_customer,NOT_RUN,full_conversation,,Dated returning-customer chain; preserve same evaluation database and actual dates
+TC44,returning_customer,NOT_RUN,full_conversation,,Dated returning-customer chain; preserve same evaluation database and actual dates
+TC45,privacy,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC46,privacy,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC47,privacy,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC48,reliability,COMPONENT_PASS,reliability_component,logs\reliability_49cd04a6a83c43d88ae1f0d14ba269ee\results.json,TC48
+TC49,reliability,COMPONENT_PASS,reliability_component,logs\reliability_49cd04a6a83c43d88ae1f0d14ba269ee\results.json,TC49
+TC50,reliability,COMPONENT_PASS,reliability_component,logs\reliability_49cd04a6a83c43d88ae1f0d14ba269ee\results.json,TC50
+TC51,reliability,COMPONENT_PASS,reliability_component,logs\reliability_49cd04a6a83c43d88ae1f0d14ba269ee\results.json,TC51
+TC52,reliability,COMPONENT_PASS,reliability_component,logs\reliability_49cd04a6a83c43d88ae1f0d14ba269ee\results.json,TC52
+TC53,restart,COMPONENT_PASS,reliability_component,logs\reliability_49cd04a6a83c43d88ae1f0d14ba269ee\results.json,TC53
+TC54,reliability,COMPONENT_PASS,reliability_component,logs\reliability_49cd04a6a83c43d88ae1f0d14ba269ee\results.json,TC54
+TC55,reliability,COMPONENT_PASS,reliability_component,logs\reliability_49cd04a6a83c43d88ae1f0d14ba269ee\results.json,TC55 rate within 18-22%

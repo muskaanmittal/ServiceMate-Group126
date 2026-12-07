@@ -1,0 +1,23 @@
+{
+  "timestamp_utc": "2026-12-06T13:33:01.768885+00:00",
+  "case_catalog_sha256": "73fe42b81430853056c91fd179ce41fae403920168f58991807d995247a15179",
+  "case_count": 55,
+  "baseline_sha256": "9bea218f325ed322f6b7f41e227548795db79350a0c3b8b1a0fd4f40cab5e16a",
+  "baseline_unchanged": true,
+  "integrity_check": "ok",
+  "foreign_key_violations": 0,
+  "steps": [
+    {
+      "name": "unit_tests",
+      "started": "2026-12-06T13:31:33.235059+00:00",
+      "ended": "2026-12-06T13:32:11.875331+00:00",
+      "exit_code": 0,
+      "log": "logs\\final_evaluation_4b299db064a544dd977c54be126d02dc\\unit_tests.txt"
+    }
+  ],
+  "case_status_counts": {
+    "NOT_RUN": 47,
+    "REVIEW_REQUIRED": 8
+  },
+  "note": "Component checks and unreviewed live observations are not full conversational passes."
+}

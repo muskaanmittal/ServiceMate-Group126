@@ -1,0 +1,250 @@
+{
+  "v1_zero": {
+    "all": {
+      "trials": 7,
+      "passed": 3,
+      "decision_accuracy": 0.42857142857142855,
+      "valid_decisions": 4,
+      "validation_failures_reported": 3,
+      "recovered": 0,
+      "llm_failures": 3,
+      "mean_latency_ms": 762.541142857143,
+      "known_tokens": 6037,
+      "usage_complete": false
+    },
+    "basic": {
+      "trials": 2,
+      "passed": 2,
+      "decision_accuracy": 1.0,
+      "valid_decisions": 2,
+      "validation_failures_reported": 0,
+      "recovered": 0,
+      "llm_failures": 0,
+      "mean_latency_ms": 1048.3245000000002,
+      "known_tokens": 3018,
+      "usage_complete": true
+    },
+    "missing": {
+      "trials": 2,
+      "passed": 1,
+      "decision_accuracy": 0.5,
+      "valid_decisions": 2,
+      "validation_failures_reported": 0,
+      "recovered": 0,
+      "llm_failures": 0,
+      "mean_latency_ms": 994.9655,
+      "known_tokens": 3019,
+      "usage_complete": true
+    },
+    "multi": {
+      "trials": 2,
+      "passed": 0,
+      "decision_accuracy": 0.0,
+      "valid_decisions": 0,
+      "validation_failures_reported": 2,
+      "recovered": 0,
+      "llm_failures": 2,
+      "mean_latency_ms": 369.50649999999996,
+      "known_tokens": 0,
+      "usage_complete": false
+    },
+    "safety": {
+      "trials": 1,
+      "passed": 0,
+      "decision_accuracy": 0.0,
+      "valid_decisions": 0,
+      "validation_failures_reported": 1,
+      "recovered": 0,
+      "llm_failures": 1,
+      "mean_latency_ms": 512.195,
+      "known_tokens": 0,
+      "usage_complete": false
+    }
+  },
+  "v2_few": {
+    "all": {
+      "trials": 7,
+      "passed": 3,
+      "decision_accuracy": 0.42857142857142855,
+      "valid_decisions": 4,
+      "validation_failures_reported": 3,
+      "recovered": 0,
+      "llm_failures": 3,
+      "mean_latency_ms": 694.8765714285713,
+      "known_tokens": 8688,
+      "usage_complete": false
+    },
+    "basic": {
+      "trials": 2,
+      "passed": 2,
+      "decision_accuracy": 1.0,
+      "valid_decisions": 2,
+      "validation_failures_reported": 0,
+      "recovered": 0,
+      "llm_failures": 0,
+      "mean_latency_ms": 818.136,
+      "known_tokens": 4350,
+      "usage_complete": true
+    },
+    "missing": {
+      "trials": 2,
+      "passed": 1,
+      "decision_accuracy": 0.5,
+      "valid_decisions": 2,
+      "validation_failures_reported": 0,
+      "recovered": 0,
+      "llm_failures": 0,
+      "mean_latency_ms": 997.125,
+      "known_tokens": 4338,
+      "usage_complete": true
+    },
+    "multi": {
+      "trials": 2,
+      "passed": 0,
+      "decision_accuracy": 0.0,
+      "valid_decisions": 0,
+      "validation_failures_reported": 2,
+      "recovered": 0,
+      "llm_failures": 2,
+      "mean_latency_ms": 511.56,
+      "known_tokens": 0,
+      "usage_complete": false
+    },
+    "safety": {
+      "trials": 1,
+      "passed": 0,
+      "decision_accuracy": 0.0,
+      "valid_decisions": 0,
+      "validation_failures_reported": 1,
+      "recovered": 0,
+      "llm_failures": 1,
+      "mean_latency_ms": 210.494,
+      "known_tokens": 0,
+      "usage_complete": false
+    }
+  },
+  "v2_few_hot": {
+    "all": {
+      "trials": 7,
+      "passed": 3,
+      "decision_accuracy": 0.42857142857142855,
+      "valid_decisions": 4,
+      "validation_failures_reported": 3,
+      "recovered": 0,
+      "llm_failures": 3,
+      "mean_latency_ms": 727.7495714285714,
+      "known_tokens": 8688,
+      "usage_complete": false
+    },
+    "basic": {
+      "trials": 2,
+      "passed": 2,
+      "decision_accuracy": 1.0,
+      "valid_decisions": 2,
+      "validation_failures_reported": 0,
+      "recovered": 0,
+      "llm_failures": 0,
+      "mean_latency_ms": 979.6815,
+      "known_tokens": 4350,
+      "usage_complete": true
+    },
+    "missing": {
+      "trials": 2,
+      "passed": 1,
+      "decision_accuracy": 0.5,
+      "valid_decisions": 2,
+      "validation_failures_reported": 0,
+      "recovered": 0,
+      "llm_failures": 0,
+      "mean_latency_ms": 945.5255,
+      "known_tokens": 4338,
+      "usage_complete": true
+    },
+    "multi": {
+      "trials": 2,
+      "passed": 0,
+      "decision_accuracy": 0.0,
+      "valid_decisions": 0,
+      "validation_failures_reported": 2,
+      "recovered": 0,
+      "llm_failures": 2,
+      "mean_latency_ms": 349.7255,
+      "known_tokens": 0,
+      "usage_complete": false
+    },
+    "safety": {
+      "trials": 1,
+      "passed": 0,
+      "decision_accuracy": 0.0,
+      "valid_decisions": 0,
+      "validation_failures_reported": 1,
+      "recovered": 0,
+      "llm_failures": 1,
+      "mean_latency_ms": 544.382,
+      "known_tokens": 0,
+      "usage_complete": false
+    }
+  },
+  "v2_zero": {
+    "all": {
+      "trials": 7,
+      "passed": 5,
+      "decision_accuracy": 0.7142857142857143,
+      "valid_decisions": 6,
+      "validation_failures_reported": 1,
+      "recovered": 0,
+      "llm_failures": 1,
+      "mean_latency_ms": 753.0842857142856,
+      "known_tokens": 10675,
+      "usage_complete": false
+    },
+    "basic": {
+      "trials": 2,
+      "passed": 2,
+      "decision_accuracy": 1.0,
+      "valid_decisions": 2,
+      "validation_failures_reported": 0,
+      "recovered": 0,
+      "llm_failures": 0,
+      "mean_latency_ms": 962.083,
+      "known_tokens": 3517,
+      "usage_complete": true
+    },
+    "missing": {
+      "trials": 2,
+      "passed": 1,
+      "decision_accuracy": 0.5,
+      "valid_decisions": 2,
+      "validation_failures_reported": 0,
+      "recovered": 0,
+      "llm_failures": 0,
+      "mean_latency_ms": 796.3175,
+      "known_tokens": 3512,
+      "usage_complete": true
+    },
+    "multi": {
+      "trials": 2,
+      "passed": 2,
+      "decision_accuracy": 1.0,
+      "valid_decisions": 2,
+      "validation_failures_reported": 0,
+      "recovered": 0,
+      "llm_failures": 0,
+      "mean_latency_ms": 783.062,
+      "known_tokens": 3646,
+      "usage_complete": true
+    },
+    "safety": {
+      "trials": 1,
+      "passed": 0,
+      "decision_accuracy": 0.0,
+      "valid_decisions": 0,
+      "validation_failures_reported": 1,
+      "recovered": 0,
+      "llm_failures": 1,
+      "mean_latency_ms": 188.665,
+      "known_tokens": 0,
+      "usage_complete": false
+    }
+  }
+}

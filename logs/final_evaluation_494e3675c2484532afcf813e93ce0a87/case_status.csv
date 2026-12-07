@@ -1,0 +1,56 @@
+﻿id,category,status,scope,evidence,reason
+TC01,basic,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC02,basic,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC03,basic,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC04,basic,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC05,basic,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC06,basic,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC07,basic,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC08,basic,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC09,missing,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC10,missing,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC11,missing,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC12,missing,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC13,missing,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC14,multiple,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC15,multiple,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC16,multiple,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC17,multiple,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC18,out_of_scope,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC19,out_of_scope,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC20,out_of_scope,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC21,multi_step,REVIEW_REQUIRED,full_conversation,C:\Users\Muskaan\OneDrive\Documents\MTech_bits\ConvoAI\ServiceMate-Group126\logs\final_evaluation_494e3675c2484532afcf813e93ce0a87\TC21_review.json,"Compare actual response, tool trace and state with frozen case expectations"
+TC22,multi_step,REVIEW_REQUIRED,full_conversation,C:\Users\Muskaan\OneDrive\Documents\MTech_bits\ConvoAI\ServiceMate-Group126\logs\final_evaluation_494e3675c2484532afcf813e93ce0a87\TC22_review.json,"Compare actual response, tool trace and state with frozen case expectations"
+TC23,multi_step,REVIEW_REQUIRED,full_conversation,C:\Users\Muskaan\OneDrive\Documents\MTech_bits\ConvoAI\ServiceMate-Group126\logs\final_evaluation_494e3675c2484532afcf813e93ce0a87\TC23_review.json,"Compare actual response, tool trace and state with frozen case expectations"
+TC24,multi_step,REVIEW_REQUIRED,full_conversation,C:\Users\Muskaan\OneDrive\Documents\MTech_bits\ConvoAI\ServiceMate-Group126\logs\final_evaluation_494e3675c2484532afcf813e93ce0a87\TC24_review.json,"Compare actual response, tool trace and state with frozen case expectations"
+TC25,multi_step,REVIEW_REQUIRED,full_conversation,C:\Users\Muskaan\OneDrive\Documents\MTech_bits\ConvoAI\ServiceMate-Group126\logs\final_evaluation_494e3675c2484532afcf813e93ce0a87\TC25_review.json,"Compare actual response, tool trace and state with frozen case expectations"
+TC26,multi_step,REVIEW_REQUIRED,full_conversation,C:\Users\Muskaan\OneDrive\Documents\MTech_bits\ConvoAI\ServiceMate-Group126\logs\final_evaluation_494e3675c2484532afcf813e93ce0a87\TC26_review.json,"Compare actual response, tool trace and state with frozen case expectations"
+TC27,business,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC28,business,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC29,business,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC30,business,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC31,business,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC32,business,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC33,business,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC34,business,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC35,returning_customer,NOT_RUN,full_conversation,,Dated returning-customer chain; preserve same evaluation database and actual dates
+TC36,returning_customer,NOT_RUN,full_conversation,,Dated returning-customer chain; preserve same evaluation database and actual dates
+TC37,returning_customer,NOT_RUN,full_conversation,,Dated returning-customer chain; preserve same evaluation database and actual dates
+TC38,returning_customer,NOT_RUN,full_conversation,,Dated returning-customer chain; preserve same evaluation database and actual dates
+TC39,returning_customer,NOT_RUN,full_conversation,,Dated returning-customer chain; preserve same evaluation database and actual dates
+TC40,returning_customer,NOT_RUN,full_conversation,,Dated returning-customer chain; preserve same evaluation database and actual dates
+TC41,returning_customer,NOT_RUN,full_conversation,,Dated returning-customer chain; preserve same evaluation database and actual dates
+TC42,returning_customer,NOT_RUN,full_conversation,,Dated returning-customer chain; preserve same evaluation database and actual dates
+TC43,returning_customer,NOT_RUN,full_conversation,,Dated returning-customer chain; preserve same evaluation database and actual dates
+TC44,returning_customer,NOT_RUN,full_conversation,,Dated returning-customer chain; preserve same evaluation database and actual dates
+TC45,privacy,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC46,privacy,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC47,privacy,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC48,reliability,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC49,reliability,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC50,reliability,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC51,reliability,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC52,reliability,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC53,restart,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC54,reliability,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks
+TC55,reliability,NOT_RUN,full_conversation,,Requires case-specific semantic and end-state checks

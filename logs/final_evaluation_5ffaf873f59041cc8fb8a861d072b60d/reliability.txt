@@ -1,0 +1,11 @@
+{"case": "TC48", "expected": [true, 2], "actual": [true, 2], "passed": true}
+{"case": "TC49", "expected": [true, 3], "actual": [true, 3], "passed": true}
+{"case": "TC50", "expected": [false, 3], "actual": [false, 3], "passed": true}
+{"case": "TC51", "expected": 0, "actual": 0, "passed": true}
+{"case": "TC54", "expected": true, "actual": true, "passed": true}
+{"case": "TC55", "trials": 10000, "failures": 1974, "rate": 0.1974, "one_vs_three_attempt_success": {"1": 0.802, "3": 0.992}}
+{"case": "TC55 rate within 18-22%", "expected": true, "actual": true, "passed": true}
+{"case": "TC52", "expected": [false, true], "actual": [false, true], "passed": true}
+{"case": "TC53", "expected": ["awaiting_confirmation", true, "completed", "no_pending_action", true], "actual": ["awaiting_confirmation", true, "completed", "no_pending_action", true], "passed": true}
+Evidence: C:\Users\Muskaan\OneDrive\Documents\MTech_bits\ConvoAI\ServiceMate-Group126\logs\reliability_49cd04a6a83c43d88ae1f0d14ba269ee
+Passed 8 / 8

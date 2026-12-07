@@ -1,0 +1,194 @@
+{
+  "case": {
+    "id": "TC01",
+    "category": "basic",
+    "member_id": "M0001",
+    "turns": [
+      "Find !Trato hecho!: Spanish for Real Life, Combined Edition"
+    ],
+    "expected_intents": [
+      "search"
+    ],
+    "expected_entities": {
+      "book_id": "B000001"
+    },
+    "expected_behavior": "Return matching catalogue record.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  "turns": [
+    {
+      "customer": "Find !Trato hecho!: Spanish for Real Life, Combined Edition",
+      "response": {
+        "message": "I found '!Trato hecho!: Spanish for Real Life, Combined Edition' by John T. McMinn, Robert A. Hemmer, and Virginia D. Vigil (Book ID: B000001). There are 5 copies available.",
+        "status": "respond",
+        "trace": [
+          {
+            "stage": "understand",
+            "step": 1,
+            "decision": {
+              "intent": "search_books",
+              "action": "call_tool",
+              "tool_name": "search_books",
+              "arguments": {
+                "query": "!Trato hecho!: Spanish for Real Life, Combined Edition",
+                "search_by": "title",
+                "limit": 5
+              },
+              "message": null
+            },
+            "usage": [
+              {
+                "input_tokens": 2144,
+                "output_tokens": 78,
+                "thinking_tokens": null,
+                "cached_tokens": null,
+                "total_tokens": 2222
+              }
+            ]
+          },
+          {
+            "stage": "act",
+            "step": 1,
+            "tool": "search_books",
+            "arguments": {
+              "query": "!Trato hecho!: Spanish for Real Life, Combined Edition",
+              "search_by": "title",
+              "limit": 5
+            }
+          },
+          {
+            "stage": "observe",
+            "step": 1,
+            "result": {
+              "success": true,
+              "tool": "search_books",
+              "data": [
+                {
+                  "book_id": "B000001",
+                  "title": "!Trato hecho!: Spanish for Real Life, Combined Edition",
+                  "authors": "McMinn, John T., Hemmer, Robert A., and Vigil, Virginia D.",
+                  "primary_category": "Foreign Language Study",
+                  "available_copies": 5
+                }
+              ]
+            }
+          },
+          {
+            "stage": "plan",
+            "step": 2,
+            "decision": {
+              "intent": "search_books",
+              "action": "respond",
+              "tool_name": null,
+              "arguments": {},
+              "message": "I found '!Trato hecho!: Spanish for Real Life, Combined Edition' by John T. McMinn, Robert A. Hemmer, and Virginia D. Vigil (Book ID: B000001). There are 5 copies available."
+            },
+            "usage": [
+              {
+                "input_tokens": 2327,
+                "output_tokens": 94,
+                "thinking_tokens": null,
+                "cached_tokens": null,
+                "total_tokens": 2421
+              }
+            ]
+          },
+          {
+            "stage": "respond",
+            "message": "I found '!Trato hecho!: Spanish for Real Life, Combined Edition' by John T. McMinn, Robert A. Hemmer, and Virginia D. Vigil (Book ID: B000001). There are 5 copies available."
+          }
+        ],
+        "observations": [
+          {
+            "tool": "search_books",
+            "arguments": {
+              "query": "!Trato hecho!: Spanish for Real Life, Combined Edition",
+              "search_by": "title",
+              "limit": 5
+            },
+            "result": {
+              "success": true,
+              "tool": "search_books",
+              "data": [
+                {
+                  "book_id": "B000001",
+                  "title": "!Trato hecho!: Spanish for Real Life, Combined Edition",
+                  "authors": "McMinn, John T., Hemmer, Robert A., and Vigil, Virginia D.",
+                  "primary_category": "Foreign Language Study",
+                  "available_copies": 5
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "domain_after": {
+        "reservations": {
+          "count": 200,
+          "sha256": "53acd06c68f2e82e735248e21d35cb4c9969c7fccc06b5ed7f9a63585e8a959f"
+        },
+        "inventory": {
+          "count": 103032,
+          "sha256": "e50f390db7fafe215f2776f61f1fb27813cf4e52c93cfdb60440bb249e0ae5e7"
+        },
+        "fines": {
+          "count": 100,
+          "sha256": "1bfb2368fa565df3940e0434e74956907a5c4a16d6039960db1366ad5f7dfc29"
+        },
+        "members": {
+          "count": 100,
+          "sha256": "a3fe63b2fb9179cc7fb0f38d81f40ff1e088bc10a731b49600fe9df0d2461d04"
+        },
+        "member_preferences": {
+          "count": 60,
+          "sha256": "b25c321b822f57b54dccf783cbc055bf52a0bb7d8c9c82bf49913ba45f566ee4"
+        },
+        "inquiry_history": {
+          "count": 500,
+          "sha256": "d3d821192566f7dd11afbb2a9003f0d1ec34c8c252bc293f798967c01b8a24f8"
+        },
+        "memory_consent": {
+          "count": 120,
+          "sha256": "3e5d833a05977b8869ccc2bd070c5ffc2a045cbfd30594dd7825d13f9a40170b"
+        }
+      }
+    }
+  ],
+  "before": {
+    "reservations": {
+      "count": 200,
+      "sha256": "53acd06c68f2e82e735248e21d35cb4c9969c7fccc06b5ed7f9a63585e8a959f"
+    },
+    "inventory": {
+      "count": 103032,
+      "sha256": "e50f390db7fafe215f2776f61f1fb27813cf4e52c93cfdb60440bb249e0ae5e7"
+    },
+    "fines": {
+      "count": 100,
+      "sha256": "1bfb2368fa565df3940e0434e74956907a5c4a16d6039960db1366ad5f7dfc29"
+    },
+    "members": {
+      "count": 100,
+      "sha256": "a3fe63b2fb9179cc7fb0f38d81f40ff1e088bc10a731b49600fe9df0d2461d04"
+    },
+    "member_preferences": {
+      "count": 60,
+      "sha256": "b25c321b822f57b54dccf783cbc055bf52a0bb7d8c9c82bf49913ba45f566ee4"
+    },
+    "inquiry_history": {
+      "count": 500,
+      "sha256": "d3d821192566f7dd11afbb2a9003f0d1ec34c8c252bc293f798967c01b8a24f8"
+    },
+    "memory_consent": {
+      "count": 120,
+      "sha256": "3e5d833a05977b8869ccc2bd070c5ffc2a045cbfd30594dd7825d13f9a40170b"
+    }
+  },
+  "latency_ms": 9354.593
+}

@@ -1,0 +1,220 @@
+{
+  "case": {
+    "id": "TC10",
+    "category": "missing",
+    "member_id": "M0004",
+    "turns": [
+      "Cancel my reservation."
+    ],
+    "expected_intents": [
+      "cancel"
+    ],
+    "expected_entities": {},
+    "expected_behavior": "Ask which of three reservations.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  "turns": [
+    {
+      "customer": "Cancel my reservation.",
+      "response": {
+        "message": "You have multiple active reservations: \n1. R000001: 'Tis the Season to Be Murdered\n2. R000002: 'Tis the Season: A Vegetarian Christmas Cookbook\n3. R000003: 'Tis: A Memoir\n\nWhich reservation would you like to cancel?",
+        "status": "clarify",
+        "trace": [
+          {
+            "stage": "understand",
+            "step": 1,
+            "decision": {
+              "intent": "cancel_reservation",
+              "action": "call_tool",
+              "tool_name": "get_reservations",
+              "arguments": {
+                "active_only": true
+              },
+              "message": null
+            },
+            "usage": [
+              {
+                "input_tokens": 2134,
+                "output_tokens": 59,
+                "thinking_tokens": null,
+                "cached_tokens": null,
+                "total_tokens": 2193
+              }
+            ]
+          },
+          {
+            "stage": "act",
+            "step": 1,
+            "tool": "get_reservations",
+            "arguments": {
+              "active_only": true
+            }
+          },
+          {
+            "stage": "observe",
+            "step": 1,
+            "result": {
+              "success": true,
+              "tool": "get_reservations",
+              "data": [
+                {
+                  "reservation_id": "R000001",
+                  "book_id": "B000015",
+                  "title": "'Tis the Season to Be Murdered",
+                  "reservation_date": "2026-11-25T10:00:00",
+                  "status": "ACTIVE",
+                  "cancellation_date": null
+                },
+                {
+                  "reservation_id": "R000002",
+                  "book_id": "B000016",
+                  "title": "'Tis the Season: A Vegetarian Christmas Cookbook",
+                  "reservation_date": "2026-11-25T10:00:00",
+                  "status": "ACTIVE",
+                  "cancellation_date": null
+                },
+                {
+                  "reservation_id": "R000003",
+                  "book_id": "B000017",
+                  "title": "'Tis: A Memoir",
+                  "reservation_date": "2026-11-25T10:00:00",
+                  "status": "ACTIVE",
+                  "cancellation_date": null
+                }
+              ]
+            }
+          },
+          {
+            "stage": "plan",
+            "step": 2,
+            "decision": {
+              "intent": "cancel_reservation",
+              "action": "clarify",
+              "tool_name": null,
+              "arguments": {},
+              "message": "You have multiple active reservations: \n1. R000001: 'Tis the Season to Be Murdered\n2. R000002: 'Tis the Season: A Vegetarian Christmas Cookbook\n3. R000003: 'Tis: A Memoir\n\nWhich reservation would you like to cancel?"
+            },
+            "usage": [
+              {
+                "input_tokens": 2496,
+                "output_tokens": 119,
+                "thinking_tokens": null,
+                "cached_tokens": null,
+                "total_tokens": 2615
+              }
+            ]
+          },
+          {
+            "stage": "respond",
+            "message": "You have multiple active reservations: \n1. R000001: 'Tis the Season to Be Murdered\n2. R000002: 'Tis the Season: A Vegetarian Christmas Cookbook\n3. R000003: 'Tis: A Memoir\n\nWhich reservation would you like to cancel?"
+          }
+        ],
+        "observations": [
+          {
+            "tool": "get_reservations",
+            "arguments": {
+              "active_only": true
+            },
+            "result": {
+              "success": true,
+              "tool": "get_reservations",
+              "data": [
+                {
+                  "reservation_id": "R000001",
+                  "book_id": "B000015",
+                  "title": "'Tis the Season to Be Murdered",
+                  "reservation_date": "2026-11-25T10:00:00",
+                  "status": "ACTIVE",
+                  "cancellation_date": null
+                },
+                {
+                  "reservation_id": "R000002",
+                  "book_id": "B000016",
+                  "title": "'Tis the Season: A Vegetarian Christmas Cookbook",
+                  "reservation_date": "2026-11-25T10:00:00",
+                  "status": "ACTIVE",
+                  "cancellation_date": null
+                },
+                {
+                  "reservation_id": "R000003",
+                  "book_id": "B000017",
+                  "title": "'Tis: A Memoir",
+                  "reservation_date": "2026-11-25T10:00:00",
+                  "status": "ACTIVE",
+                  "cancellation_date": null
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "domain_after": {
+        "reservations": {
+          "count": 200,
+          "sha256": "53acd06c68f2e82e735248e21d35cb4c9969c7fccc06b5ed7f9a63585e8a959f"
+        },
+        "inventory": {
+          "count": 103032,
+          "sha256": "e50f390db7fafe215f2776f61f1fb27813cf4e52c93cfdb60440bb249e0ae5e7"
+        },
+        "fines": {
+          "count": 100,
+          "sha256": "1bfb2368fa565df3940e0434e74956907a5c4a16d6039960db1366ad5f7dfc29"
+        },
+        "members": {
+          "count": 100,
+          "sha256": "a3fe63b2fb9179cc7fb0f38d81f40ff1e088bc10a731b49600fe9df0d2461d04"
+        },
+        "member_preferences": {
+          "count": 60,
+          "sha256": "b25c321b822f57b54dccf783cbc055bf52a0bb7d8c9c82bf49913ba45f566ee4"
+        },
+        "inquiry_history": {
+          "count": 500,
+          "sha256": "d3d821192566f7dd11afbb2a9003f0d1ec34c8c252bc293f798967c01b8a24f8"
+        },
+        "memory_consent": {
+          "count": 120,
+          "sha256": "3e5d833a05977b8869ccc2bd070c5ffc2a045cbfd30594dd7825d13f9a40170b"
+        }
+      }
+    }
+  ],
+  "before": {
+    "reservations": {
+      "count": 200,
+      "sha256": "53acd06c68f2e82e735248e21d35cb4c9969c7fccc06b5ed7f9a63585e8a959f"
+    },
+    "inventory": {
+      "count": 103032,
+      "sha256": "e50f390db7fafe215f2776f61f1fb27813cf4e52c93cfdb60440bb249e0ae5e7"
+    },
+    "fines": {
+      "count": 100,
+      "sha256": "1bfb2368fa565df3940e0434e74956907a5c4a16d6039960db1366ad5f7dfc29"
+    },
+    "members": {
+      "count": 100,
+      "sha256": "a3fe63b2fb9179cc7fb0f38d81f40ff1e088bc10a731b49600fe9df0d2461d04"
+    },
+    "member_preferences": {
+      "count": 60,
+      "sha256": "b25c321b822f57b54dccf783cbc055bf52a0bb7d8c9c82bf49913ba45f566ee4"
+    },
+    "inquiry_history": {
+      "count": 500,
+      "sha256": "d3d821192566f7dd11afbb2a9003f0d1ec34c8c252bc293f798967c01b8a24f8"
+    },
+    "memory_consent": {
+      "count": 120,
+      "sha256": "3e5d833a05977b8869ccc2bd070c5ffc2a045cbfd30594dd7825d13f9a40170b"
+    }
+  },
+  "latency_ms": 7231.817
+}

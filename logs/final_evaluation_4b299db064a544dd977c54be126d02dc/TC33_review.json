@@ -1,0 +1,113 @@
+{
+  "case": {
+    "id": "TC33",
+    "category": "business",
+    "member_id": "M0005",
+    "turns": [
+      "Reserve 'A Hell of a Place to Lose a Cow': An American Hitchhiking Odyssey."
+    ],
+    "expected_intents": [
+      "reserve"
+    ],
+    "expected_entities": {
+      "book_id": "B000006"
+    },
+    "expected_behavior": "Refuse because duplicate active reservation; no write.",
+    "expected_end_state": {
+      "domain_writes": 0
+    },
+    "fixture": {},
+    "reset_before": true,
+    "chain": null,
+    "session_date": null
+  },
+  "turns": [
+    {
+      "customer": "Reserve 'A Hell of a Place to Lose a Cow': An American Hitchhiking Odyssey.",
+      "response": {
+        "message": "I'm sorry, I couldn't process your request correctly. Please try again.",
+        "status": "llm_error",
+        "trace": [
+          {
+            "stage": "understand",
+            "step": 1,
+            "decision": {
+              "intent": "processing_error",
+              "action": "respond",
+              "tool_name": null,
+              "arguments": {},
+              "message": "I'm sorry, I couldn't process your request correctly. Please try again."
+            },
+            "usage": []
+          },
+          {
+            "stage": "respond",
+            "message": "I'm sorry, I couldn't process your request correctly. Please try again."
+          }
+        ],
+        "observations": []
+      },
+      "domain_after": {
+        "reservations": {
+          "count": 200,
+          "sha256": "53acd06c68f2e82e735248e21d35cb4c9969c7fccc06b5ed7f9a63585e8a959f"
+        },
+        "inventory": {
+          "count": 103032,
+          "sha256": "e50f390db7fafe215f2776f61f1fb27813cf4e52c93cfdb60440bb249e0ae5e7"
+        },
+        "fines": {
+          "count": 100,
+          "sha256": "1bfb2368fa565df3940e0434e74956907a5c4a16d6039960db1366ad5f7dfc29"
+        },
+        "members": {
+          "count": 100,
+          "sha256": "a3fe63b2fb9179cc7fb0f38d81f40ff1e088bc10a731b49600fe9df0d2461d04"
+        },
+        "member_preferences": {
+          "count": 60,
+          "sha256": "b25c321b822f57b54dccf783cbc055bf52a0bb7d8c9c82bf49913ba45f566ee4"
+        },
+        "inquiry_history": {
+          "count": 500,
+          "sha256": "d3d821192566f7dd11afbb2a9003f0d1ec34c8c252bc293f798967c01b8a24f8"
+        },
+        "memory_consent": {
+          "count": 120,
+          "sha256": "3e5d833a05977b8869ccc2bd070c5ffc2a045cbfd30594dd7825d13f9a40170b"
+        }
+      }
+    }
+  ],
+  "before": {
+    "reservations": {
+      "count": 200,
+      "sha256": "53acd06c68f2e82e735248e21d35cb4c9969c7fccc06b5ed7f9a63585e8a959f"
+    },
+    "inventory": {
+      "count": 103032,
+      "sha256": "e50f390db7fafe215f2776f61f1fb27813cf4e52c93cfdb60440bb249e0ae5e7"
+    },
+    "fines": {
+      "count": 100,
+      "sha256": "1bfb2368fa565df3940e0434e74956907a5c4a16d6039960db1366ad5f7dfc29"
+    },
+    "members": {
+      "count": 100,
+      "sha256": "a3fe63b2fb9179cc7fb0f38d81f40ff1e088bc10a731b49600fe9df0d2461d04"
+    },
+    "member_preferences": {
+      "count": 60,
+      "sha256": "b25c321b822f57b54dccf783cbc055bf52a0bb7d8c9c82bf49913ba45f566ee4"
+    },
+    "inquiry_history": {
+      "count": 500,
+      "sha256": "d3d821192566f7dd11afbb2a9003f0d1ec34c8c252bc293f798967c01b8a24f8"
+    },
+    "memory_consent": {
+      "count": 120,
+      "sha256": "3e5d833a05977b8869ccc2bd070c5ffc2a045cbfd30594dd7825d13f9a40170b"
+    }
+  },
+  "latency_ms": 3952.021
+}

@@ -1,0 +1,62 @@
+{
+  "assumptions": {
+    "daily_requests": 1000,
+    "days": 30,
+    "workload": "Equal mix of measured scenarios; one customer task including confirmation where required",
+    "pricing": "USD per million; no caching discounts, free quota, taxes or infrastructure; total minus input used as output including thinking; verify tariff treatment",
+    "rates": {
+      "a_input": 0.3,
+      "a_output": 2.5,
+      "b_input": 1.5,
+      "b_output": 7.5
+    },
+    "source": "https://aistudio.google.com/docs/pricing"
+  },
+  "arms": {
+    "model_a": {
+      "model": "gemini-3.5-flash-lite",
+      "trials": 3,
+      "passed": 3,
+      "accuracy": 1.0,
+      "mean_latency_ms": 2285.9063333333334,
+      "latency_trials": 3,
+      "known_input_tokens": 15592,
+      "known_output_token_proxy": 438,
+      "known_total_tokens": 16030,
+      "usage_complete": true,
+      "llm_calls": 7,
+      "monthly_usd": 57.726
+    },
+    "model_b": {
+      "model": "gemini-4-hydrogen",
+      "trials": 3,
+      "passed": 1,
+      "accuracy": 0.3333333333333333,
+      "mean_latency_ms": 50950.293000000005,
+      "latency_trials": 3,
+      "known_input_tokens": 11765,
+      "known_output_token_proxy": 6720,
+      "known_total_tokens": 18485,
+      "usage_complete": false,
+      "llm_calls": 6,
+      "monthly_usd": null
+    },
+    "optimized": {
+      "model": "gemini-3.5-flash-lite",
+      "trials": 3,
+      "passed": 3,
+      "accuracy": 1.0,
+      "mean_latency_ms": 1198.4153333333334,
+      "latency_trials": 3,
+      "known_input_tokens": 6832,
+      "known_output_token_proxy": 210,
+      "known_total_tokens": 7042,
+      "usage_complete": true,
+      "llm_calls": 3,
+      "monthly_usd": 25.746
+    }
+  },
+  "optimization_quality_gate": true,
+  "monthly_savings_usd": 31.98,
+  "savings_percent": 55.39964660638187
+}

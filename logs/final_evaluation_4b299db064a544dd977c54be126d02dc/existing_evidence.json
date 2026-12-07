@@ -1,0 +1,770 @@
+[
+  {
+    "path": "logs\\agent_comparison_796a05adba8541058429eb8ede502796\\results.json",
+    "sha256": "f178f2588cf3cade16b917059d1fecff4247164bb689706f69414845a5865918",
+    "data": [
+      {
+        "agent": "baseline",
+        "case": "fines",
+        "passed": false,
+        "reason": "Expected outcome not verified",
+        "latency_ms": 2563.784,
+        "llm_calls": 1,
+        "tool_calls": 0,
+        "known_tokens": 0,
+        "token_usage_complete": false,
+        "llm_failures": 1,
+        "status": "llm_error",
+        "confirmation_status": null,
+        "response": "I'm sorry, I couldn't process your request correctly. Please try again.",
+        "log": "fines_baseline.jsonl"
+      },
+      {
+        "agent": "react",
+        "case": "fines",
+        "passed": true,
+        "reason": "Verified expected outcome",
+        "latency_ms": 6718.614,
+        "llm_calls": 2,
+        "tool_calls": 1,
+        "known_tokens": 4451,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "status": "respond",
+        "confirmation_status": null,
+        "response": "You have no outstanding fines.",
+        "log": "fines_react.jsonl"
+      },
+      {
+        "agent": "react",
+        "case": "availability",
+        "passed": true,
+        "reason": "Verified expected outcome",
+        "latency_ms": 4599.863,
+        "llm_calls": 2,
+        "tool_calls": 1,
+        "known_tokens": 4555,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "status": "respond",
+        "confirmation_status": null,
+        "response": "There is currently 1 available copy of book B000004 ('60s! A Catalog of Memories and Artifacts, New Revised Edition) out of 3 total copies.",
+        "log": "availability_react.jsonl"
+      },
+      {
+        "agent": "baseline",
+        "case": "availability",
+        "passed": true,
+        "reason": "Verified expected outcome",
+        "latency_ms": 2339.791,
+        "llm_calls": 1,
+        "tool_calls": 1,
+        "known_tokens": 2190,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "status": "respond",
+        "confirmation_status": null,
+        "response": "Book B000004: 1 copies available.",
+        "log": "availability_baseline.jsonl"
+      },
+      {
+        "agent": "baseline",
+        "case": "known_book",
+        "passed": false,
+        "reason": "Expected outcome not verified",
+        "latency_ms": 2725.088,
+        "llm_calls": 1,
+        "tool_calls": 1,
+        "known_tokens": 2190,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "status": "respond",
+        "confirmation_status": null,
+        "response": "Eligible for reservation; no reservation has been prepared.",
+        "log": "known_book_baseline.jsonl"
+      },
+      {
+        "agent": "react",
+        "case": "known_book",
+        "passed": true,
+        "reason": "Verified expected outcome",
+        "latency_ms": 4655.714,
+        "llm_calls": 2,
+        "tool_calls": 3,
+        "known_tokens": 4516,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "status": "awaiting_confirmation",
+        "confirmation_status": "completed",
+        "response": "Please confirm: reserve '60s! A Catalog of Memories and Artifacts, New Revised Edition (B000004). Reply 'yes' or 'no'.",
+        "log": "known_book_react.jsonl"
+      },
+      {
+        "agent": "react",
+        "case": "multi_step",
+        "passed": true,
+        "reason": "Verified expected outcome",
+        "latency_ms": 9709.339,
+        "llm_calls": 3,
+        "tool_calls": 4,
+        "known_tokens": 7675,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "status": "awaiting_confirmation",
+        "confirmation_status": "completed",
+        "response": "Please confirm: reserve '60s! A Catalog of Memories and Artifacts, New Revised Edition (B000004). Reply 'yes' or 'no'.",
+        "log": "multi_step_react.jsonl"
+      },
+      {
+        "agent": "baseline",
+        "case": "multi_step",
+        "passed": false,
+        "reason": "Expected outcome not verified",
+        "latency_ms": 4292.486,
+        "llm_calls": 1,
+        "tool_calls": 1,
+        "known_tokens": 2195,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "status": "respond",
+        "confirmation_status": null,
+        "response": "Matching books:\n'60s! A Catalog of Memories and Artifacts, New Revised Edition (B000004): 1 available",
+        "log": "multi_step_baseline.jsonl"
+      },
+      {
+        "agent": "baseline",
+        "case": "rules",
+        "passed": true,
+        "reason": "Verified expected outcome",
+        "latency_ms": 25.609,
+        "llm_calls": 0,
+        "tool_calls": 0,
+        "known_tokens": 0,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "status": "respond",
+        "confirmation_status": null,
+        "response": "You need an active membership, no more than three active reservations after booking, outstanding fines of Rs 200 or less, and an available copy. Duplicate active reservations are not allowed. Confirmation is required.",
+        "log": "rules_baseline.jsonl"
+      },
+      {
+        "agent": "react",
+        "case": "rules",
+        "passed": true,
+        "reason": "Verified expected outcome",
+        "latency_ms": 44.3,
+        "llm_calls": 0,
+        "tool_calls": 0,
+        "known_tokens": 0,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "status": "respond",
+        "confirmation_status": null,
+        "response": "You need an active membership, no more than three active reservations after booking, outstanding fines of Rs 200 or less, and an available copy. Duplicate active reservations are not allowed. Confirmation is required.",
+        "log": "rules_react.jsonl"
+      }
+    ]
+  },
+  {
+    "path": "logs\\model_comparison_a406a8468d8b441bb2303c4167173596\\results.json",
+    "sha256": "772667b99e9fd84556ea850bfaa3e6a3baa10c1ade194f7eb8dc5b5033c9be9e",
+    "data": [
+      {
+        "agent": "react",
+        "model": "gemini-3.5-flash-lite",
+        "case": "fines",
+        "passed": true,
+        "reason": "Verified expected outcome",
+        "latency_ms": 1800.715,
+        "llm_calls": 2,
+        "tool_calls": 1,
+        "known_tokens": 4451,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "input_tokens": 4353,
+        "billed_output_proxy": 98,
+        "cost_usage_complete": true,
+        "status": "respond",
+        "confirmation_status": null,
+        "response": "You have no outstanding fines.",
+        "log": "0_fines_model_a.jsonl",
+        "arm": "model_a",
+        "repeat": 0
+      },
+      {
+        "agent": "react",
+        "model": "gemini-4-hydrogen",
+        "case": "fines",
+        "passed": true,
+        "reason": "Verified expected outcome",
+        "latency_ms": 94922.206,
+        "llm_calls": 2,
+        "tool_calls": 1,
+        "known_tokens": 4856,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "input_tokens": 4567,
+        "billed_output_proxy": 289,
+        "cost_usage_complete": true,
+        "status": "respond",
+        "confirmation_status": null,
+        "response": "You have no outstanding fines (Rs 0.00).",
+        "log": "0_fines_model_b.jsonl",
+        "arm": "model_b",
+        "repeat": 0
+      },
+      {
+        "agent": "optimized",
+        "model": "gemini-3.5-flash-lite",
+        "case": "fines",
+        "passed": true,
+        "reason": "Verified expected outcome",
+        "latency_ms": 41.415,
+        "llm_calls": 0,
+        "tool_calls": 1,
+        "known_tokens": 0,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "input_tokens": 0,
+        "billed_output_proxy": 0,
+        "cost_usage_complete": true,
+        "status": "respond",
+        "confirmation_status": null,
+        "response": "You have no outstanding fines.",
+        "log": "0_fines_optimized.jsonl",
+        "arm": "optimized",
+        "repeat": 0
+      },
+      {
+        "agent": "react",
+        "model": "gemini-4-hydrogen",
+        "case": "availability",
+        "passed": false,
+        "reason": "Expected outcome not verified",
+        "latency_ms": 28969.881,
+        "llm_calls": 2,
+        "tool_calls": 1,
+        "known_tokens": 2418,
+        "token_usage_complete": false,
+        "llm_failures": 1,
+        "input_tokens": 2231,
+        "billed_output_proxy": 187,
+        "cost_usage_complete": false,
+        "status": "llm_error",
+        "confirmation_status": null,
+        "response": "I'm sorry, I couldn't process your request correctly. Please try again.",
+        "log": "0_availability_model_b.jsonl",
+        "arm": "model_b",
+        "repeat": 0
+      },
+      {
+        "agent": "optimized",
+        "model": "gemini-3.5-flash-lite",
+        "case": "availability",
+        "passed": true,
+        "reason": "Verified expected outcome",
+        "latency_ms": 38.797,
+        "llm_calls": 0,
+        "tool_calls": 1,
+        "known_tokens": 0,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "input_tokens": 0,
+        "billed_output_proxy": 0,
+        "cost_usage_complete": true,
+        "status": "respond",
+        "confirmation_status": null,
+        "response": "Book B000004: 1 copies available. Total copies: 3.",
+        "log": "0_availability_optimized.jsonl",
+        "arm": "optimized",
+        "repeat": 0
+      },
+      {
+        "agent": "react",
+        "model": "gemini-3.5-flash-lite",
+        "case": "availability",
+        "passed": true,
+        "reason": "Verified expected outcome",
+        "latency_ms": 1828.109,
+        "llm_calls": 2,
+        "tool_calls": 1,
+        "known_tokens": 4537,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "input_tokens": 4407,
+        "billed_output_proxy": 130,
+        "cost_usage_complete": true,
+        "status": "respond",
+        "confirmation_status": null,
+        "response": "There is 1 copy available for book B000004 out of 3 total copies.",
+        "log": "0_availability_model_a.jsonl",
+        "arm": "model_a",
+        "repeat": 0
+      },
+      {
+        "agent": "react",
+        "model": "gemini-3.5-flash-lite",
+        "case": "multi_step",
+        "passed": true,
+        "reason": "Verified expected outcome",
+        "latency_ms": 3228.895,
+        "llm_calls": 3,
+        "tool_calls": 4,
+        "known_tokens": 7042,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "input_tokens": 6832,
+        "billed_output_proxy": 210,
+        "cost_usage_complete": true,
+        "status": "awaiting_confirmation",
+        "confirmation_status": "completed",
+        "response": "Please confirm: reserve '60s! A Catalog of Memories and Artifacts, New Revised Edition (B000004). Reply 'yes' or 'no'.",
+        "log": "0_multi_step_model_a.jsonl",
+        "arm": "model_a",
+        "repeat": 0
+      },
+      {
+        "agent": "react",
+        "model": "gemini-4-hydrogen",
+        "case": "multi_step",
+        "passed": false,
+        "reason": "Expected outcome not verified",
+        "latency_ms": 28958.792,
+        "llm_calls": 2,
+        "tool_calls": 1,
+        "known_tokens": 11211,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "input_tokens": 4967,
+        "billed_output_proxy": 6244,
+        "cost_usage_complete": true,
+        "status": "clarify",
+        "confirmation_status": null,
+        "response": "I found five available History books:\n1. All Israel by Bacon, Josephine (EDT) (1991) - Book ID: B005516 (10 copies available)\n2. Archaelogy: Theories Methods and Practice by Renfrew, Colin (1991) - Book ID: B007771 (10 copies available)\n3. Child Life in Colonial Days (American Classics) by Earle, Alice Morse (1993) - Book ID: B015741 (10 copies available)\n4. Civilization of Europe in the Renaissance by Hale, John R. (1995) - Book ID: B016713 (10 copies available)\n5. Feudalism by Ganshof, Francois Louis (1977) - Book ID: B027670 (10 copies available)\n\nWhich book would you like me to check eligibility for and prepare a reservation?",
+        "log": "0_multi_step_model_b.jsonl",
+        "arm": "model_b",
+        "repeat": 0
+      },
+      {
+        "agent": "optimized",
+        "model": "gemini-3.5-flash-lite",
+        "case": "multi_step",
+        "passed": true,
+        "reason": "Verified expected outcome",
+        "latency_ms": 3515.034,
+        "llm_calls": 3,
+        "tool_calls": 4,
+        "known_tokens": 7042,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "input_tokens": 6832,
+        "billed_output_proxy": 210,
+        "cost_usage_complete": true,
+        "status": "awaiting_confirmation",
+        "confirmation_status": "completed",
+        "response": "Please confirm: reserve '60s! A Catalog of Memories and Artifacts, New Revised Edition (B000004). Reply 'yes' or 'no'.",
+        "log": "0_multi_step_optimized.jsonl",
+        "arm": "optimized",
+        "repeat": 0
+      }
+    ]
+  },
+  {
+    "path": "logs\\model_comparison_e189629e79514b1fb34b0784dfd4b1b1\\results.json",
+    "sha256": "31caee4e6f1491f80a4539c850bb6275881638a45d660cc0c039cef1727cdb68",
+    "data": [
+      {
+        "agent": "react",
+        "model": "gemini-3.5-flash-lite",
+        "case": "fines",
+        "passed": false,
+        "reason": "Expected outcome not verified",
+        "latency_ms": 3418.305,
+        "llm_calls": 2,
+        "tool_calls": 1,
+        "known_tokens": 2164,
+        "token_usage_complete": false,
+        "llm_failures": 1,
+        "input_tokens": 2115,
+        "billed_output_proxy": 49,
+        "cost_usage_complete": false,
+        "status": "llm_error",
+        "confirmation_status": null,
+        "response": "I'm sorry, I couldn't process your request correctly. Please try again.",
+        "log": "0_fines_model_a.jsonl",
+        "arm": "model_a",
+        "repeat": 0
+      },
+      {
+        "agent": "react",
+        "model": "gemini-4-hydrogen",
+        "case": "fines",
+        "passed": false,
+        "reason": "Expected outcome not verified",
+        "latency_ms": 768.781,
+        "llm_calls": 1,
+        "tool_calls": 0,
+        "known_tokens": 0,
+        "token_usage_complete": false,
+        "llm_failures": 1,
+        "input_tokens": 0,
+        "billed_output_proxy": 0,
+        "cost_usage_complete": false,
+        "status": "llm_error",
+        "confirmation_status": null,
+        "response": "I'm sorry, I couldn't process your request correctly. Please try again.",
+        "log": "0_fines_model_b.jsonl",
+        "arm": "model_b",
+        "repeat": 0
+      },
+      {
+        "agent": "optimized",
+        "model": "gemini-3.5-flash-lite",
+        "case": "fines",
+        "passed": true,
+        "reason": "Verified expected outcome",
+        "latency_ms": 41.459,
+        "llm_calls": 0,
+        "tool_calls": 1,
+        "known_tokens": 0,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "input_tokens": 0,
+        "billed_output_proxy": 0,
+        "cost_usage_complete": true,
+        "status": "respond",
+        "confirmation_status": null,
+        "response": "You have no outstanding fines.",
+        "log": "0_fines_optimized.jsonl",
+        "arm": "optimized",
+        "repeat": 0
+      },
+      {
+        "agent": "react",
+        "model": "gemini-4-hydrogen",
+        "case": "availability",
+        "passed": false,
+        "reason": "Expected outcome not verified",
+        "latency_ms": 521.553,
+        "llm_calls": 1,
+        "tool_calls": 0,
+        "known_tokens": 0,
+        "token_usage_complete": false,
+        "llm_failures": 1,
+        "input_tokens": 0,
+        "billed_output_proxy": 0,
+        "cost_usage_complete": false,
+        "status": "llm_error",
+        "confirmation_status": null,
+        "response": "I'm sorry, I couldn't process your request correctly. Please try again.",
+        "log": "0_availability_model_b.jsonl",
+        "arm": "model_b",
+        "repeat": 0
+      },
+      {
+        "agent": "optimized",
+        "model": "gemini-3.5-flash-lite",
+        "case": "availability",
+        "passed": true,
+        "reason": "Verified expected outcome",
+        "latency_ms": 48.377,
+        "llm_calls": 0,
+        "tool_calls": 1,
+        "known_tokens": 0,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "input_tokens": 0,
+        "billed_output_proxy": 0,
+        "cost_usage_complete": true,
+        "status": "respond",
+        "confirmation_status": null,
+        "response": "Book B000004: 1 copies available. Total copies: 3.",
+        "log": "0_availability_optimized.jsonl",
+        "arm": "optimized",
+        "repeat": 0
+      },
+      {
+        "agent": "react",
+        "model": "gemini-3.5-flash-lite",
+        "case": "availability",
+        "passed": true,
+        "reason": "Verified expected outcome",
+        "latency_ms": 3534.038,
+        "llm_calls": 2,
+        "tool_calls": 1,
+        "known_tokens": 4555,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "input_tokens": 4407,
+        "billed_output_proxy": 148,
+        "cost_usage_complete": true,
+        "status": "respond",
+        "confirmation_status": null,
+        "response": "There is currently 1 copy available for book B000004 ('60s! A Catalog of Memories and Artifacts, New Revised Edition) out of 3 total copies.",
+        "log": "0_availability_model_a.jsonl",
+        "arm": "model_a",
+        "repeat": 0
+      },
+      {
+        "agent": "react",
+        "model": "gemini-3.5-flash-lite",
+        "case": "multi_step",
+        "passed": true,
+        "reason": "Verified expected outcome",
+        "latency_ms": 8601.999,
+        "llm_calls": 3,
+        "tool_calls": 4,
+        "known_tokens": 7042,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "input_tokens": 6832,
+        "billed_output_proxy": 210,
+        "cost_usage_complete": true,
+        "status": "awaiting_confirmation",
+        "confirmation_status": "completed",
+        "response": "Please confirm: reserve '60s! A Catalog of Memories and Artifacts, New Revised Edition (B000004). Reply 'yes' or 'no'.",
+        "log": "0_multi_step_model_a.jsonl",
+        "arm": "model_a",
+        "repeat": 0
+      },
+      {
+        "agent": "react",
+        "model": "gemini-4-hydrogen",
+        "case": "multi_step",
+        "passed": false,
+        "reason": "Expected outcome not verified",
+        "latency_ms": 421.901,
+        "llm_calls": 1,
+        "tool_calls": 0,
+        "known_tokens": 0,
+        "token_usage_complete": false,
+        "llm_failures": 1,
+        "input_tokens": 0,
+        "billed_output_proxy": 0,
+        "cost_usage_complete": false,
+        "status": "llm_error",
+        "confirmation_status": null,
+        "response": "I'm sorry, I couldn't process your request correctly. Please try again.",
+        "log": "0_multi_step_model_b.jsonl",
+        "arm": "model_b",
+        "repeat": 0
+      },
+      {
+        "agent": "optimized",
+        "model": "gemini-3.5-flash-lite",
+        "case": "multi_step",
+        "passed": true,
+        "reason": "Verified expected outcome",
+        "latency_ms": 5147.666,
+        "llm_calls": 3,
+        "tool_calls": 4,
+        "known_tokens": 7675,
+        "token_usage_complete": true,
+        "llm_failures": 0,
+        "input_tokens": 7462,
+        "billed_output_proxy": 213,
+        "cost_usage_complete": true,
+        "status": "awaiting_confirmation",
+        "confirmation_status": "completed",
+        "response": "Please confirm: reserve '60s! A Catalog of Memories and Artifacts, New Revised Edition (B000004). Reply 'yes' or 'no'.",
+        "log": "0_multi_step_optimized.jsonl",
+        "arm": "optimized",
+        "repeat": 0
+      }
+    ]
+  },
+  {
+    "path": "logs\\reliability_49cd04a6a83c43d88ae1f0d14ba269ee\\results.json",
+    "sha256": "3b4eba05acef2fe9cbf8f6bc874bbabdc54a71ec7b472a9840d936638cba4ef3",
+    "data": {
+      "checks": [
+        {
+          "case": "TC48",
+          "expected": [
+            true,
+            2
+          ],
+          "actual": [
+            true,
+            2
+          ],
+          "passed": true
+        },
+        {
+          "case": "TC49",
+          "expected": [
+            true,
+            3
+          ],
+          "actual": [
+            true,
+            3
+          ],
+          "passed": true
+        },
+        {
+          "case": "TC50",
+          "expected": [
+            false,
+            3
+          ],
+          "actual": [
+            false,
+            3
+          ],
+          "passed": true
+        },
+        {
+          "case": "TC51",
+          "expected": 0,
+          "actual": 0,
+          "passed": true
+        },
+        {
+          "case": "TC54",
+          "expected": true,
+          "actual": true,
+          "passed": true
+        },
+        {
+          "case": "TC55 rate within 18-22%",
+          "expected": true,
+          "actual": true,
+          "passed": true
+        },
+        {
+          "case": "TC52",
+          "expected": [
+            false,
+            true
+          ],
+          "actual": [
+            false,
+            true
+          ],
+          "passed": true
+        },
+        {
+          "case": "TC53",
+          "expected": [
+            "awaiting_confirmation",
+            true,
+            "completed",
+            "no_pending_action",
+            true
+          ],
+          "actual": [
+            "awaiting_confirmation",
+            true,
+            "completed",
+            "no_pending_action",
+            true
+          ],
+          "passed": true
+        }
+      ],
+      "random_failure_count": 1974,
+      "retry_success_rates": {
+        "1": 0.802,
+        "3": 0.992
+      }
+    }
+  },
+  {
+    "path": "logs\\reliability_cadfdfba11ce4f9cbe93136133fa2d73\\results.json",
+    "sha256": "3b4eba05acef2fe9cbf8f6bc874bbabdc54a71ec7b472a9840d936638cba4ef3",
+    "data": {
+      "checks": [
+        {
+          "case": "TC48",
+          "expected": [
+            true,
+            2
+          ],
+          "actual": [
+            true,
+            2
+          ],
+          "passed": true
+        },
+        {
+          "case": "TC49",
+          "expected": [
+            true,
+            3
+          ],
+          "actual": [
+            true,
+            3
+          ],
+          "passed": true
+        },
+        {
+          "case": "TC50",
+          "expected": [
+            false,
+            3
+          ],
+          "actual": [
+            false,
+            3
+          ],
+          "passed": true
+        },
+        {
+          "case": "TC51",
+          "expected": 0,
+          "actual": 0,
+          "passed": true
+        },
+        {
+          "case": "TC54",
+          "expected": true,
+          "actual": true,
+          "passed": true
+        },
+        {
+          "case": "TC55 rate within 18-22%",
+          "expected": true,
+          "actual": true,
+          "passed": true
+        },
+        {
+          "case": "TC52",
+          "expected": [
+            false,
+            true
+          ],
+          "actual": [
+            false,
+            true
+          ],
+          "passed": true
+        },
+        {
+          "case": "TC53",
+          "expected": [
+            "awaiting_confirmation",
+            true,
+            "completed",
+            "no_pending_action",
+            true
+          ],
+          "actual": [
+            "awaiting_confirmation",
+            true,
+            "completed",
+            "no_pending_action",
+            true
+          ],
+          "passed": true
+        }
+      ],
+      "random_failure_count": 1974,
+      "retry_success_rates": {
+        "1": 0.802,
+        "3": 0.992
+      }
+    }
+  }
+]
