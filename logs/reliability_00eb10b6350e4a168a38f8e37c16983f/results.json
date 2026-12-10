@@ -1,0 +1,93 @@
+{
+  "checks": [
+    {
+      "case": "TC48",
+      "expected": [
+        true,
+        2
+      ],
+      "actual": [
+        true,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "case": "TC49",
+      "expected": [
+        true,
+        3
+      ],
+      "actual": [
+        true,
+        3
+      ],
+      "passed": true
+    },
+    {
+      "case": "TC50",
+      "expected": [
+        false,
+        3
+      ],
+      "actual": [
+        false,
+        3
+      ],
+      "passed": true
+    },
+    {
+      "case": "TC51",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "case": "TC54",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "case": "TC55 rate within 18-22%",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "case": "TC52",
+      "expected": [
+        false,
+        true
+      ],
+      "actual": [
+        false,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "case": "TC53",
+      "expected": [
+        "awaiting_confirmation",
+        true,
+        "completed",
+        "no_pending_action",
+        true
+      ],
+      "actual": [
+        "awaiting_confirmation",
+        true,
+        "completed",
+        "no_pending_action",
+        true
+      ],
+      "passed": true
+    }
+  ],
+  "random_failure_count": 1974,
+  "retry_success_rates": {
+    "1": 0.802,
+    "3": 0.992
+  }
+}
